@@ -1,0 +1,451 @@
+Sheet row,Patient ID,POLE/POLD1 Mutation Status,Mutation Type,ACMG Classification,Age (years),Gender,Tumor Location,TNM Stage,Tumor Differentiation,Tumor Size (cm),Received Immunotherapy,Immunotherapy Drug,Treatment Line,Treatment Regimen,MSI Status,TMB (mut/Mb),PD-L1 Status,Immunotherapy Response,Tumor Shrinkage Rate (%),PFS (months),OS (months),TRAE Occurred,TRAE Grade,TRAE Type
+3,PP-0001,Mutant,POLE Mutant,Pathogenic,66.5,Female,Rectum,IV,Moderate,5.2,No,N/A,N/A,N/A,MSI-L,179.9,Positive (TPS≥1%),N/A,,9.2,184.2,Yes,Grade 1-2,Diarrhea/Colitis
+4,PP-0002,Mutant,POLE Mutant,Pathogenic,61.1,Male,Rectum,IV,Moderate,7.4,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,26.3,Positive (TPS≥1%),CR,-93.8,10.9,75.9,No,N/A,N/A
+5,PP-0003,Mutant,POLE Mutant,Pathogenic,67.8,Female,Colon,IV,Moderate,8.6,No,N/A,N/A,N/A,MSS,47.6,Positive (TPS≥1%),N/A,,22.3,57.7,Yes,Grade 1-2,Thyroid Dysfunction
+6,PP-0004,Mutant,POLE Mutant,Pathogenic,75.2,Male,Colon,III,Moderate,8.7,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSI-H,56.5,Positive (TPS≥1%),PR,-41.1,5.3,62.5,No,N/A,N/A
+7,PP-0005,Mutant,POLE Mutant,Pathogenic,60.3,Male,Rectum,I-II,Moderate,4.6,Yes,Tislelizumab,First-line,Immunotherapy + Chemotherapy,MSS,20.9,Negative (TPS<1%),PR,-71.8,29.7,65.5,No,N/A,N/A
+8,PP-0006,Mutant,POLE Mutant,Pathogenic,60.3,Male,Colon,IV,Moderate,5.4,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,102.4,Negative (TPS<1%),PR,-33.7,9.6,123.1,No,N/A,N/A
+9,PP-0007,Mutant,POLE Mutant,Pathogenic,75.7,Male,Rectum,III,Well,2.3,No,N/A,N/A,N/A,MSI-H,35.8,Negative (TPS<1%),N/A,,13.1,60.1,No,N/A,N/A
+10,PP-0008,Mutant,POLE Mutant,Likely Pathogenic,68.8,Male,Rectum,III,Moderate,4.1,No,N/A,N/A,N/A,MSI-L,54.6,Positive (TPS≥1%),N/A,,17.5,113.9,No,N/A,N/A
+11,PP-0009,Mutant,POLE Mutant,Likely Pathogenic,58.3,Male,Rectum,I-II,Moderate,7.8,Yes,Tislelizumab,Second-line,Immunotherapy + Chemotherapy,MSI-L,44.4,Positive (TPS≥1%),PR,-59.1,66.8,117.2,Yes,Grade 1-2,Rash
+12,PP-0010,Mutant,POLE Mutant,Likely Pathogenic,66.9,Male,Rectum,I-II,Moderate,9.2,Yes,Sintilimab,Second-line,Immunotherapy + Chemotherapy,MSS,33.9,Positive (TPS≥1%),PR,-75.8,32.1,60.2,No,N/A,N/A
+13,PP-0011,Mutant,POLE Mutant,Likely Pathogenic,58.4,Male,Rectum,I-II,Poor,3.2,No,N/A,N/A,N/A,MSI-H,63.4,Positive (TPS≥1%),N/A,,8.6,80,No,N/A,N/A
+14,PP-0012,Mutant,POLE Mutant,Likely Pathogenic,58.3,Male,Colon,III,Poor,4.6,Yes,Nivolumab,First-line,Monotherapy,MSS,53.7,Positive (TPS≥1%),PD,73.3,17.1,45.2,Yes,Grade 1-2,Pneumonitis
+15,PP-0013,Mutant,POLE Mutant,VUS,64.4,Male,Rectum,IV,Moderate,5.7,No,N/A,N/A,N/A,MSI-L,47.4,Negative (TPS<1%),N/A,,14.4,94.6,Yes,Grade 1-2,Rash
+16,PP-0014,Mutant,POLE Mutant,VUS,46,Male,Colon,III,Moderate,6.4,No,N/A,N/A,N/A,MSS,35.6,Negative (TPS<1%),N/A,,19.9,99.7,No,N/A,N/A
+17,PP-0015,Mutant,POLE Mutant,VUS,47.6,Male,Colon,IV,Moderate,4.1,Yes,Nivolumab,Third-line or later,Immunotherapy + Anti-angiogenic,MSI-L,82.4,Negative (TPS<1%),PR,-50.7,19.1,60.1,No,N/A,N/A
+18,PP-0016,Mutant,POLE Mutant,Likely Benign,57.5,Female,Rectum,IV,Moderate,6.7,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,239.5,Positive (TPS≥1%),CR,-90.3,11.8,42.6,No,N/A,N/A
+19,PP-0017,Mutant,POLE Mutant,Likely Benign,53.7,Male,Rectum,IV,Well,4.8,No,N/A,N/A,N/A,MSS,71.4,Positive (TPS≥1%),N/A,,46.7,78,No,N/A,N/A
+20,PP-0018,Mutant,POLD1 Mutant,Pathogenic,65,Female,Rectum,IV,Moderate,5.8,No,N/A,N/A,N/A,MSS,89.4,Positive (TPS≥1%),N/A,,14,48.7,Yes,Grade 1-2,Rash
+21,PP-0019,Mutant,POLD1 Mutant,Pathogenic,54.6,Female,Rectum,IV,Poor,6.9,Yes,Sintilimab,Third-line or later,Immunotherapy + Chemotherapy,MSS,16.8,Positive (TPS≥1%),PR,-47.6,93.1,45.3,Yes,Grade 1-2,Thyroid Dysfunction
+22,PP-0020,Mutant,POLD1 Mutant,Pathogenic,50.3,Male,Colon,I-II,Moderate,5.8,No,N/A,N/A,N/A,MSI-H,49.7,Positive (TPS≥1%),N/A,,12.4,95.4,No,N/A,N/A
+23,PP-0021,Mutant,POLD1 Mutant,Likely Pathogenic,74.8,Female,Colon,I-II,Moderate,4.9,Yes,Tislelizumab,Second-line,Immunotherapy + Chemotherapy,MSS,20.6,Positive (TPS≥1%),PR,-44.1,22.9,125.1,Yes,Grade 1-2,Rash
+24,PP-0022,Mutant,Other Variant,Pathogenic,60.4,Female,Rectum,I-II,Moderate,5.6,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSI-H,14.5,Positive (TPS≥1%),SD,3.3,47.3,99.8,No,N/A,N/A
+25,PP-0023,Mutant,Other Variant,Pathogenic,62.9,Male,Colon,IV,Moderate,5.6,No,N/A,N/A,N/A,MSI-L,22.6,Positive (TPS≥1%),N/A,,8.5,68.2,No,N/A,N/A
+26,PP-0024,Mutant,Other Variant,VUS,50.2,Male,Colon,IV,Moderate,5,No,N/A,N/A,N/A,MSS,72,Positive (TPS≥1%),N/A,,19.2,218,Yes,Grade 1-2,Rash
+27,PP-0025,Mutant,Other Variant,VUS,57.7,Female,Colon,I-II,Moderate,5.3,Yes,Nivolumab,First-line,Immunotherapy + Anti-angiogenic,MSI-L,62.2,Negative (TPS<1%),PR,-35.4,6.9,141.4,No,N/A,N/A
+28,PP-0026,Mutant,Other Variant,Likely Benign,63.2,Female,Colon,IV,Well,9.2,No,N/A,N/A,N/A,MSI-L,40.7,Positive (TPS≥1%),N/A,,17.8,117.8,Yes,Grade 1-2,Hepatitis
+29,PP-0027,Wild-type,Wild-type,Wild-type,50.2,Male,Colon,I-II,Well,7.3,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,3.7,Negative (TPS<1%),PR,-63.5,9.1,11.6,No,N/A,N/A
+30,PP-0028,Wild-type,Wild-type,Wild-type,64.3,Male,Colon,IV,Poor,5.3,Yes,Nivolumab,Second-line,Monotherapy,MSS,7.3,Negative (TPS<1%),PR,-30.6,16.6,38.3,No,N/A,N/A
+31,PP-0029,Wild-type,Wild-type,Wild-type,55.3,Male,Colon,I-II,Moderate,7.6,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,9.3,Negative (TPS<1%),SD,6.2,19.4,22.5,No,N/A,N/A
+32,PP-0030,Wild-type,Wild-type,Wild-type,58.1,Male,Colon,I-II,Moderate,5.2,No,N/A,N/A,N/A,MSS,8.7,Negative (TPS<1%),N/A,,6.4,6.5,No,N/A,N/A
+33,PP-0031,Wild-type,Wild-type,Wild-type,55.3,Female,Rectum,III,Moderate,8.7,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,3.2,Negative (TPS<1%),SD,-18.8,17.4,31.9,No,N/A,N/A
+34,PP-0032,Wild-type,Wild-type,Wild-type,77.8,Male,Colon,I-II,Poor,6.9,Yes,Nivolumab,Third-line or later,Monotherapy,MSS,5.1,Negative (TPS<1%),PR,-65.9,5,14.8,No,N/A,N/A
+35,PP-0033,Wild-type,Wild-type,Wild-type,60.7,Male,Colon,I-II,Moderate,5.8,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,7.7,Positive (TPS≥1%),SD,-17.8,7.1,6.9,No,N/A,N/A
+36,PP-0034,Wild-type,Wild-type,Wild-type,51.1,Female,Rectum,I-II,Moderate,7,No,N/A,N/A,N/A,MSS,10.5,Negative (TPS<1%),N/A,,5.5,9.2,No,N/A,N/A
+37,PP-0035,Wild-type,Wild-type,Wild-type,68.4,Male,Colon,IV,Poor,2.4,Yes,Nivolumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,2.7,Negative (TPS<1%),CR,-91.2,7.3,12.6,No,N/A,N/A
+38,PP-0036,Wild-type,Wild-type,Wild-type,49.6,Male,Rectum,III,Poor,3.4,No,N/A,N/A,N/A,MSS,7.4,Negative (TPS<1%),N/A,,3.1,114.5,No,N/A,N/A
+39,PP-0037,Wild-type,Wild-type,Wild-type,62.7,Female,Rectum,I-II,Well,3.3,Yes,Sintilimab,Second-line,Immunotherapy + Chemotherapy,MSS,8.6,Positive (TPS≥1%),PD,47.3,23.6,12.2,No,N/A,N/A
+40,PP-0038,Wild-type,Wild-type,Wild-type,42.8,Female,Colon,III,Poor,6.3,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,12.2,Negative (TPS<1%),SD,-28.7,11.9,31.7,No,N/A,N/A
+41,PP-0039,Wild-type,Wild-type,Wild-type,48.6,Male,Colon,IV,Moderate,10,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,11.3,Negative (TPS<1%),SD,10.6,22.6,11.8,No,N/A,N/A
+42,PP-0040,Wild-type,Wild-type,Wild-type,62.6,Female,Rectum,I-II,Moderate,11.1,No,N/A,N/A,N/A,MSS,10.7,Negative (TPS<1%),N/A,,21,14.6,No,N/A,N/A
+43,PP-0041,Wild-type,Wild-type,Wild-type,67.6,Male,Rectum,III,Well,7.5,No,N/A,N/A,N/A,MSS,5.4,Negative (TPS<1%),N/A,,3.8,40.5,No,N/A,N/A
+44,PP-0042,Wild-type,Wild-type,Wild-type,62.4,Male,Colon,I-II,Well,7.2,Yes,Nivolumab,First-line,Monotherapy,MSS,3.1,Negative (TPS<1%),PR,-72,24.2,180,No,N/A,N/A
+45,PP-0043,Wild-type,Wild-type,Wild-type,59.7,Female,Rectum,I-II,Moderate,1.9,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,6.6,Negative (TPS<1%),PD,69.3,4.2,39.7,No,N/A,N/A
+46,PP-0044,Wild-type,Wild-type,Wild-type,58,Male,Colon,IV,Moderate,4.8,Yes,Nivolumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,13.2,Negative (TPS<1%),PR,-48.9,7.4,42.5,No,N/A,N/A
+47,PP-0045,Wild-type,Wild-type,Wild-type,47.2,Male,Rectum,I-II,Moderate,4.2,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,16.1,Negative (TPS<1%),SD,-11.3,3.5,8.3,No,N/A,N/A
+48,PP-0046,Wild-type,Wild-type,Wild-type,54.2,Male,Colon,III,Moderate,4.6,Yes,Tislelizumab,First-line,Immunotherapy + Chemotherapy,MSS,11.4,Negative (TPS<1%),PD,84.9,5.7,24.2,No,N/A,N/A
+49,PP-0047,Wild-type,Wild-type,Wild-type,56.6,Male,Rectum,IV,Poor,5.6,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Anti-angiogenic,MSS,9.9,Negative (TPS<1%),SD,16.5,6.3,38.5,No,N/A,N/A
+50,PP-0048,Wild-type,Wild-type,Wild-type,70.5,Male,Rectum,I-II,Well,4.9,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,9.7,Positive (TPS≥1%),SD,8,20.1,36.7,Yes,Grade 1-2,Rash
+51,PP-0049,Wild-type,Wild-type,Wild-type,64,Male,Rectum,III,Moderate,1.4,Yes,Sintilimab,Second-line,Immunotherapy + Chemotherapy,MSS,6.1,Positive (TPS≥1%),SD,14.1,30.4,31.7,No,N/A,N/A
+52,PP-0050,Wild-type,Wild-type,Wild-type,44.6,Male,Colon,I-II,Well,7.7,Yes,Pembrolizumab,First-line,Monotherapy,MSS,7.5,Negative (TPS<1%),PD,27,4.2,67.6,No,N/A,N/A
+53,PP-0051,Wild-type,Wild-type,Wild-type,63.8,Male,Colon,IV,Moderate,3.5,Yes,Sintilimab,Third-line or later,Immunotherapy + Chemotherapy,MSI-H,18.4,Negative (TPS<1%),PD,86,6.4,47,No,N/A,N/A
+54,PP-0052,Wild-type,Wild-type,Wild-type,57.3,Female,Colon,III,Moderate,6.6,Yes,Sintilimab,First-line,Monotherapy,MSS,5,Positive (TPS≥1%),PD,36.1,29.5,32.7,No,N/A,N/A
+55,PP-0053,Wild-type,Wild-type,Wild-type,54.6,Female,Colon,IV,Poor,10.8,Yes,Pembrolizumab,First-line,Monotherapy,MSS,17.9,Negative (TPS<1%),PD,88,3.4,10.9,No,N/A,N/A
+56,PP-0054,Wild-type,Wild-type,Wild-type,66.4,Female,Colon,III,Well,3.9,No,N/A,N/A,N/A,MSS,6.8,Negative (TPS<1%),N/A,,24.7,19.8,No,N/A,N/A
+57,PP-0055,Wild-type,Wild-type,Wild-type,70.3,Female,Rectum,I-II,Well,1,Yes,Nivolumab,First-line,Monotherapy,MSS,15.5,Positive (TPS≥1%),SD,16.7,10.4,41.7,Yes,Grade 1-2,Hepatitis
+58,PP-0056,Wild-type,Wild-type,Wild-type,69.4,Male,Colon,IV,Moderate,5.3,Yes,Pembrolizumab,First-line,Immunotherapy + Anti-angiogenic,MSS,4,Negative (TPS<1%),PR,-72.5,16,28.4,No,N/A,N/A
+59,PP-0057,Wild-type,Wild-type,Wild-type,53.1,Male,Colon,IV,Moderate,8.5,Yes,Tislelizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,10.7,Positive (TPS≥1%),SD,-1.4,8.5,17.7,No,N/A,N/A
+60,PP-0058,Wild-type,Wild-type,Wild-type,58,Female,Rectum,III,Moderate,10.5,Yes,Pembrolizumab,Third-line or later,Monotherapy,MSS,5.5,Negative (TPS<1%),SD,-28.2,17.9,35.3,No,N/A,N/A
+61,PP-0059,Wild-type,Wild-type,Wild-type,63.8,Female,Rectum,IV,Poor,3.2,Yes,Pembrolizumab,First-line,Monotherapy,MSS,3.9,Negative (TPS<1%),PD,23.6,8.2,53.9,No,N/A,N/A
+62,PP-0060,Wild-type,Wild-type,Wild-type,69.8,Female,Rectum,IV,Moderate,7.1,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,8.9,Negative (TPS<1%),PR,-79.3,9,11.5,No,N/A,N/A
+63,PP-0061,Wild-type,Wild-type,Wild-type,56.4,Male,Rectum,I-II,Moderate,4.9,No,N/A,N/A,N/A,MSS,13.3,Positive (TPS≥1%),N/A,,5.8,10.4,No,N/A,N/A
+64,PP-0062,Wild-type,Wild-type,Wild-type,59.1,Male,Colon,I-II,Poor,5.8,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,5.2,Negative (TPS<1%),SD,15.7,8.1,60.9,Yes,Grade 1-2,Diarrhea/Colitis
+65,PP-0063,Wild-type,Wild-type,Wild-type,50.6,Male,Colon,III,Moderate,12.1,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,3.8,Negative (TPS<1%),SD,10.5,5.6,26.4,No,N/A,N/A
+66,PP-0064,Wild-type,Wild-type,Wild-type,49.8,Male,Rectum,III,Poor,2.5,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,7.6,Negative (TPS<1%),CR,-94.6,6.2,18.4,No,N/A,N/A
+67,PP-0065,Wild-type,Wild-type,Wild-type,68.3,Female,Rectum,IV,Well,6.6,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,7.7,Positive (TPS≥1%),SD,-5,3.4,19,No,N/A,N/A
+68,PP-0066,Wild-type,Wild-type,Wild-type,73.3,Female,Colon,IV,Moderate,7.1,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,10.5,Negative (TPS<1%),PR,-45.8,8.6,35,No,N/A,N/A
+69,PP-0067,Wild-type,Wild-type,Wild-type,60.1,Male,Rectum,I-II,Well,8.5,No,N/A,N/A,N/A,MSS,12.9,Negative (TPS<1%),N/A,,11.5,8.7,No,N/A,N/A
+70,PP-0068,Wild-type,Wild-type,Wild-type,70,Female,Colon,I-II,Well,6.2,Yes,Pembrolizumab,Second-line,Monotherapy,MSI-H,7.8,Negative (TPS<1%),SD,7.7,20.9,26.9,Yes,Grade 3-4,Diarrhea/Colitis
+71,PP-0069,Wild-type,Wild-type,Wild-type,64.1,Female,Colon,IV,Poor,6.7,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,20.2,Negative (TPS<1%),SD,-21.8,11.3,22.5,No,N/A,N/A
+72,PP-0070,Wild-type,Wild-type,Wild-type,54.9,Male,Colon,I-II,Well,5.1,Yes,Pembrolizumab,Third-line or later,Monotherapy,MSS,8.9,Negative (TPS<1%),SD,-20.7,6.8,27,Yes,Grade 1-2,Rash
+73,PP-0071,Wild-type,Wild-type,Wild-type,64.1,Male,Rectum,IV,Moderate,6.6,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,6.7,Negative (TPS<1%),PD,69,13.7,5.6,No,N/A,N/A
+74,PP-0072,Wild-type,Wild-type,Wild-type,74.9,Male,Rectum,III,Moderate,5.2,No,N/A,N/A,N/A,MSI-H,3.6,Positive (TPS≥1%),N/A,,6.7,18.5,No,N/A,N/A
+75,PP-0073,Wild-type,Wild-type,Wild-type,60.5,Male,Colon,IV,Moderate,7.4,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,7,Negative (TPS<1%),PR,-31.9,11.7,59,No,N/A,N/A
+76,PP-0074,Wild-type,Wild-type,Wild-type,75.2,Male,Rectum,I-II,Poor,5.1,Yes,Tislelizumab,First-line,Immunotherapy + Chemotherapy,MSS,6.8,Positive (TPS≥1%),SD,-25.5,5.7,15.2,No,N/A,N/A
+77,PP-0075,Wild-type,Wild-type,Wild-type,36.7,Male,Colon,III,Well,6.9,Yes,Tislelizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,12.9,Negative (TPS<1%),SD,-16.8,6.8,12,Yes,Grade 1-2,Rash
+78,PP-0076,Wild-type,Wild-type,Wild-type,68.4,Male,Colon,III,Moderate,5.9,No,N/A,N/A,N/A,MSS,10.1,Negative (TPS<1%),N/A,,7.7,42.1,No,N/A,N/A
+79,PP-0077,Wild-type,Wild-type,Wild-type,61.6,Male,Rectum,III,Poor,8.6,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSI-H,4.4,Negative (TPS<1%),PD,85.4,4.7,32,No,N/A,N/A
+80,PP-0078,Wild-type,Wild-type,Wild-type,58,Female,Rectum,I-II,Moderate,5.9,Yes,Tislelizumab,Second-line,Immunotherapy + Chemotherapy,MSS,8.7,Positive (TPS≥1%),PD,60.1,3,14.5,No,N/A,N/A
+81,PP-0079,Wild-type,Wild-type,Wild-type,61.6,Male,Rectum,IV,Poor,1.9,Yes,Tislelizumab,First-line,Immunotherapy + Chemotherapy,MSS,11.2,Negative (TPS<1%),SD,7.2,7.8,86.7,No,N/A,N/A
+82,PP-0080,Wild-type,Wild-type,Wild-type,42.5,Female,Rectum,IV,Well,8.9,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,17.2,Negative (TPS<1%),PR,-52.7,8.1,3.9,No,N/A,N/A
+83,PP-0081,Wild-type,Wild-type,Wild-type,58.8,Male,Rectum,I-II,Moderate,3.9,Yes,Tislelizumab,First-line,Monotherapy,MSS,12.5,Positive (TPS≥1%),SD,-24.7,2.4,23.3,No,N/A,N/A
+84,PP-0082,Wild-type,Wild-type,Wild-type,64.1,Female,Colon,I-II,Moderate,4.5,Yes,Sintilimab,First-line,Immunotherapy + Chemotherapy,MSS,11.7,Positive (TPS≥1%),SD,12,15.1,30.7,Yes,Grade 3-4,Rash
+85,PP-0083,Wild-type,Wild-type,Wild-type,74.4,Male,Colon,I-II,Moderate,4.6,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,8.2,Positive (TPS≥1%),PD,27.9,11,57.5,No,N/A,N/A
+86,PP-0084,Wild-type,Wild-type,Wild-type,56,Male,Colon,IV,Poor,9.2,Yes,Pembrolizumab,Second-line,Monotherapy,MSI-H,9.7,Negative (TPS<1%),PR,-66.9,6.7,46.4,No,N/A,N/A
+87,PP-0085,Wild-type,Wild-type,Wild-type,53.4,Female,Colon,III,Moderate,1.1,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,14.9,Negative (TPS<1%),PD,30.3,3.1,11,No,N/A,N/A
+88,PP-0086,Wild-type,Wild-type,Wild-type,56.2,Female,Colon,III,Moderate,13.2,Yes,Pembrolizumab,First-line,Monotherapy,MSS,4.1,Negative (TPS<1%),PD,28.1,2.8,18.2,No,N/A,N/A
+89,PP-0087,Wild-type,Wild-type,Wild-type,69.2,Female,Rectum,I-II,Moderate,8.4,Yes,Pembrolizumab,Third-line or later,Monotherapy,MSS,6.7,Positive (TPS≥1%),SD,-11.9,9.5,24.9,Yes,Grade 1-2,Rash
+90,PP-0088,Wild-type,Wild-type,Wild-type,63.8,Male,Colon,III,Moderate,6.5,Yes,Sintilimab,Third-line or later,Immunotherapy + Chemotherapy,MSS,5.4,Negative (TPS<1%),PD,38.7,10.2,10.8,Yes,Grade 1-2,Diarrhea/Colitis
+91,PP-0089,Wild-type,Wild-type,Wild-type,55.9,Male,Colon,III,Moderate,5.9,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,9.7,Negative (TPS<1%),SD,-17.7,8.6,6.9,No,N/A,N/A
+92,PP-0090,Wild-type,Wild-type,Wild-type,65.5,Female,Colon,III,Poor,6.7,No,N/A,N/A,N/A,MSS,14.8,Negative (TPS<1%),N/A,,25.4,17.8,No,N/A,N/A
+93,PP-0091,Wild-type,Wild-type,Wild-type,61.7,Female,Rectum,IV,Moderate,7.2,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,5.9,Negative (TPS<1%),PD,89.9,7,80.9,Yes,Grade 3-4,Diarrhea/Colitis
+94,PP-0092,Wild-type,Wild-type,Wild-type,69.7,Female,Colon,I-II,Moderate,7.5,Yes,Tislelizumab,Third-line or later,Monotherapy,MSS,2.4,Positive (TPS≥1%),PR,-36.7,4.1,9.2,Yes,Grade 3-4,Rash
+95,PP-0093,Wild-type,Wild-type,Wild-type,54.3,Female,Rectum,IV,Well,7.3,Yes,Nivolumab,First-line,Monotherapy,MSS,6.5,Positive (TPS≥1%),SD,-22.9,4.5,21.5,No,N/A,N/A
+96,PP-0094,Wild-type,Wild-type,Wild-type,57.8,Male,Colon,III,Well,6.2,No,N/A,N/A,N/A,MSS,12.6,Positive (TPS≥1%),N/A,,13.3,41,No,N/A,N/A
+97,PP-0095,Wild-type,Wild-type,Wild-type,57.2,Female,Colon,III,Moderate,5.5,Yes,Tislelizumab,First-line,Monotherapy,MSS,10.5,Positive (TPS≥1%),SD,-21.3,59.3,3.8,No,N/A,N/A
+98,PP-0096,Wild-type,Wild-type,Wild-type,47.3,Male,Rectum,IV,Moderate,5.7,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,9.9,Positive (TPS≥1%),SD,7.4,15,14.5,Yes,Grade 1-2,Rash
+99,PP-0097,Wild-type,Wild-type,Wild-type,63.5,Male,Rectum,IV,Poor,5.6,Yes,Nivolumab,Second-line,Monotherapy,MSS,7,Positive (TPS≥1%),PR,-54.7,6.5,13.8,No,N/A,N/A
+100,PP-0098,Wild-type,Wild-type,Wild-type,63.2,Male,Colon,IV,Moderate,8.6,Yes,Nivolumab,First-line,Monotherapy,MSS,4.2,Negative (TPS<1%),PD,94.9,5.2,87.4,Yes,Grade 1-2,Rash
+101,PP-0099,Wild-type,Wild-type,Wild-type,60.8,Male,Rectum,I-II,Moderate,7.4,Yes,Nivolumab,Third-line or later,Monotherapy,MSS,10.4,Negative (TPS<1%),SD,16.6,17.7,23.1,Yes,Grade 1-2,Thyroid Dysfunction
+102,PP-0100,Wild-type,Wild-type,Wild-type,58.6,Male,Colon,I-II,Well,1,Yes,Pembrolizumab,First-line,Monotherapy,MSS,5.3,Negative (TPS<1%),SD,-10.1,25.2,6.8,No,N/A,N/A
+103,PP-0101,Wild-type,Wild-type,Wild-type,47.8,Male,Colon,IV,Poor,7.5,Yes,Tislelizumab,Second-line,Immunotherapy + Chemotherapy,MSS,23.8,Negative (TPS<1%),PD,59.4,3.9,4,No,N/A,N/A
+104,PP-0102,Wild-type,Wild-type,Wild-type,56.9,Female,Rectum,III,Moderate,6.4,No,N/A,N/A,N/A,MSS,10.6,Negative (TPS<1%),N/A,,6,25.8,No,N/A,N/A
+105,PP-0103,Wild-type,Wild-type,Wild-type,57.6,Male,Rectum,I-II,Well,6,Yes,Tislelizumab,First-line,Immunotherapy + Chemotherapy,MSI-H,6,Positive (TPS≥1%),SD,-5.5,10.5,25.6,No,N/A,N/A
+106,PP-0104,Wild-type,Wild-type,Wild-type,53.4,Female,Rectum,I-II,Moderate,5.1,Yes,Nivolumab,Second-line,Immunotherapy + Anti-angiogenic,MSI-H,5.9,Negative (TPS<1%),PD,86.6,3.6,43.2,No,N/A,N/A
+107,PP-0105,Wild-type,Wild-type,Wild-type,59.3,Male,Rectum,I-II,Moderate,8.6,Yes,Tislelizumab,First-line,Immunotherapy + Chemotherapy,MSS,7.6,Negative (TPS<1%),SD,-13,11.6,40.8,No,N/A,N/A
+108,PP-0106,Wild-type,Wild-type,Wild-type,64.5,Male,Rectum,IV,Well,8.2,Yes,Pembrolizumab,First-line,Monotherapy,MSS,7.1,Negative (TPS<1%),SD,-1.5,2.6,29.1,No,N/A,N/A
+109,PP-0107,Wild-type,Wild-type,Wild-type,78.2,Female,Rectum,I-II,Moderate,4.2,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,14,Negative (TPS<1%),PR,-40.3,4.3,16.5,No,N/A,N/A
+110,PP-0108,Wild-type,Wild-type,Wild-type,62.4,Male,Rectum,I-II,Moderate,6.9,Yes,Tislelizumab,Second-line,Immunotherapy + Chemotherapy,MSS,8.8,Negative (TPS<1%),SD,-13,14.2,24.4,No,N/A,N/A
+111,PP-0109,Wild-type,Wild-type,Wild-type,63.2,Male,Rectum,I-II,Well,3.8,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,5.5,Positive (TPS≥1%),PR,-68.1,5.4,22.8,No,N/A,N/A
+112,PP-0110,Wild-type,Wild-type,Wild-type,60.1,Male,Rectum,I-II,Poor,2.8,No,N/A,N/A,N/A,MSS,20.6,Negative (TPS<1%),N/A,,3.4,57,No,N/A,N/A
+113,PP-0111,Wild-type,Wild-type,Wild-type,43.1,Male,Rectum,I-II,Poor,4.6,No,N/A,N/A,N/A,MSI-H,8.2,Negative (TPS<1%),N/A,,8.5,55.5,No,N/A,N/A
+114,PP-0112,Wild-type,Wild-type,Wild-type,60.6,Female,Rectum,III,Moderate,8,Yes,Nivolumab,Third-line or later,Monotherapy,MSS,11.8,Positive (TPS≥1%),PD,44.4,6.8,14.9,No,N/A,N/A
+115,PP-0113,Wild-type,Wild-type,Wild-type,61.4,Male,Colon,I-II,Moderate,8.2,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,5.9,Negative (TPS<1%),PR,-57,5.7,45.8,No,N/A,N/A
+116,PP-0114,Wild-type,Wild-type,Wild-type,83.5,Female,Rectum,IV,Moderate,7.2,No,N/A,N/A,N/A,MSS,9.6,Negative (TPS<1%),N/A,,6,38,No,N/A,N/A
+117,PP-0115,Wild-type,Wild-type,Wild-type,59,Male,Rectum,I-II,Moderate,7.7,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,9.3,Negative (TPS<1%),SD,-27.3,7.5,4.7,No,N/A,N/A
+118,PP-0116,Wild-type,Wild-type,Wild-type,63.6,Female,Colon,III,Moderate,7.2,No,N/A,N/A,N/A,MSI-H,3.1,Negative (TPS<1%),N/A,,6.6,8.8,Yes,Grade 1-2,Diarrhea/Colitis
+119,PP-0117,Wild-type,Wild-type,Wild-type,60.5,Female,Rectum,IV,Well,4.5,Yes,Nivolumab,First-line,Monotherapy,MSS,21.9,Negative (TPS<1%),SD,-2.9,10,8.8,No,N/A,N/A
+120,PP-0118,Wild-type,Wild-type,Wild-type,50,Female,Colon,IV,Moderate,7,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,15.3,Positive (TPS≥1%),SD,-11.9,18.7,21.1,No,N/A,N/A
+121,PP-0119,Wild-type,Wild-type,Wild-type,71.3,Male,Colon,III,Poor,7.8,Yes,Tislelizumab,First-line,Immunotherapy + Chemotherapy,MSS,6.6,Negative (TPS<1%),SD,17.3,8.7,38.4,No,N/A,N/A
+122,PP-0120,Wild-type,Wild-type,Wild-type,67.7,Male,Rectum,I-II,Moderate,7.7,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,4.6,Negative (TPS<1%),SD,-16.6,19.2,22.3,No,N/A,N/A
+123,PP-0121,Wild-type,Wild-type,Wild-type,68.1,Male,Colon,I-II,Well,8.7,Yes,Sintilimab,First-line,Monotherapy,MSS,9.5,Negative (TPS<1%),PR,-57.1,5.7,5.5,No,N/A,N/A
+124,PP-0122,Wild-type,Wild-type,Wild-type,52.4,Female,Rectum,IV,Poor,7.6,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,8.4,Positive (TPS≥1%),PD,36.5,6.1,13.9,No,N/A,N/A
+125,PP-0123,Wild-type,Wild-type,Wild-type,73.7,Female,Rectum,IV,Moderate,6.8,Yes,Tislelizumab,First-line,Monotherapy,MSS,9.6,Negative (TPS<1%),SD,-28,10.6,17.2,No,N/A,N/A
+126,PP-0124,Wild-type,Wild-type,Wild-type,47.9,Female,Colon,IV,Moderate,8.5,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,8.8,Negative (TPS<1%),SD,8.2,15.9,13.9,No,N/A,N/A
+127,PP-0125,Wild-type,Wild-type,Wild-type,66.2,Male,Colon,III,Well,5.9,Yes,Sintilimab,First-line,Immunotherapy + Chemotherapy,MSS,10.3,Negative (TPS<1%),SD,-1.9,9.4,58.5,No,N/A,N/A
+128,PP-0126,Wild-type,Wild-type,Wild-type,81,Female,Colon,IV,Moderate,4,No,N/A,N/A,N/A,MSS,16.5,Negative (TPS<1%),N/A,,12.4,21.6,No,N/A,N/A
+129,PP-0127,Wild-type,Wild-type,Wild-type,51.7,Female,Rectum,III,Moderate,5.6,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,10.6,Positive (TPS≥1%),PR,-42.9,6.4,13.7,No,N/A,N/A
+130,PP-0128,Wild-type,Wild-type,Wild-type,55.6,Male,Rectum,I-II,Moderate,4.3,No,N/A,N/A,N/A,MSI-H,4.7,Negative (TPS<1%),N/A,,5.4,14.7,No,N/A,N/A
+131,PP-0129,Wild-type,Wild-type,Wild-type,61.7,Male,Rectum,III,Moderate,4.4,Yes,Sintilimab,Third-line or later,Immunotherapy + Chemotherapy,MSS,15.8,Negative (TPS<1%),PR,-37.4,16.6,19,Yes,Grade 1-2,Diarrhea/Colitis
+132,PP-0130,Wild-type,Wild-type,Wild-type,56.2,Female,Colon,IV,Poor,5.7,Yes,Pembrolizumab,First-line,Immunotherapy + Anti-angiogenic,MSS,18.2,Negative (TPS<1%),PR,-36.3,3.8,93.4,No,N/A,N/A
+133,PP-0131,Wild-type,Wild-type,Wild-type,46.5,Female,Rectum,I-II,Poor,4.2,No,N/A,N/A,N/A,MSS,38.7,Negative (TPS<1%),N/A,,12.3,7.4,No,N/A,N/A
+134,PP-0132,Wild-type,Wild-type,Wild-type,61.4,Female,Colon,IV,Poor,5.3,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,4.6,Positive (TPS≥1%),SD,5.7,7.2,24.8,No,N/A,N/A
+135,PP-0133,Wild-type,Wild-type,Wild-type,51,Male,Rectum,I-II,Moderate,1.6,Yes,Nivolumab,Third-line or later,Monotherapy,MSS,9,Negative (TPS<1%),SD,14.5,32.3,9.4,No,N/A,N/A
+136,PP-0134,Wild-type,Wild-type,Wild-type,65.2,Female,Colon,III,Moderate,6.5,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,2.8,Negative (TPS<1%),PR,-71.1,19.4,69.5,No,N/A,N/A
+137,PP-0135,Wild-type,Wild-type,Wild-type,52.3,Male,Rectum,I-II,Poor,6,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,10.5,Negative (TPS<1%),SD,-25.1,6.3,18.2,Yes,Grade 1-2,Rash
+138,PP-0136,Wild-type,Wild-type,Wild-type,75.1,Male,Colon,III,Poor,4.1,No,N/A,N/A,N/A,MSS,6.1,Negative (TPS<1%),N/A,,4.7,19.3,Yes,Grade 1-2,Thyroid Dysfunction
+139,PP-0137,Wild-type,Wild-type,Wild-type,53.6,Male,Rectum,IV,Well,7.5,No,N/A,N/A,N/A,MSS,20.9,Negative (TPS<1%),N/A,,9.6,38.5,No,N/A,N/A
+140,PP-0138,Wild-type,Wild-type,Wild-type,57.8,Female,Colon,I-II,Well,8.2,Yes,Sintilimab,First-line,Monotherapy,MSS,5.4,Negative (TPS<1%),PR,-32.8,21,12.5,No,N/A,N/A
+141,PP-0139,Wild-type,Wild-type,Wild-type,68.3,Female,Rectum,IV,Moderate,2.3,Yes,Sintilimab,First-line,Monotherapy,MSS,3.4,Positive (TPS≥1%),PD,50.1,2.5,22.3,No,N/A,N/A
+142,PP-0140,Wild-type,Wild-type,Wild-type,49.5,Female,Rectum,IV,Poor,4.2,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,6.3,Negative (TPS<1%),PD,63.6,12,27.7,No,N/A,N/A
+143,PP-0141,Wild-type,Wild-type,Wild-type,62.9,Male,Colon,IV,Moderate,4.2,Yes,Sintilimab,Second-line,Immunotherapy + Chemotherapy,MSS,3,Negative (TPS<1%),PR,-44.9,7.8,25.1,No,N/A,N/A
+144,PP-0142,Wild-type,Wild-type,Wild-type,72.8,Female,Rectum,I-II,Moderate,3.8,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,11.6,Negative (TPS<1%),SD,18.5,28.3,30.8,No,N/A,N/A
+145,PP-0143,Wild-type,Wild-type,Wild-type,46,Male,Rectum,III,Well,7.9,Yes,Tislelizumab,Second-line,Immunotherapy + Chemotherapy,MSS,2.8,Negative (TPS<1%),PR,-46.4,7.5,15.2,No,N/A,N/A
+146,PP-0144,Wild-type,Wild-type,Wild-type,62.5,Female,Colon,I-II,Moderate,5.6,Yes,Tislelizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,8.1,Negative (TPS<1%),PR,-74.3,8.7,84.1,No,N/A,N/A
+147,PP-0145,Wild-type,Wild-type,Wild-type,63.2,Male,Colon,IV,Poor,5.4,Yes,Pembrolizumab,First-line,Monotherapy,MSS,2.8,Negative (TPS<1%),CR,-90,8.6,22.3,No,N/A,N/A
+148,PP-0146,Wild-type,Wild-type,Wild-type,68,Male,Rectum,IV,Moderate,1.4,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,6.8,Negative (TPS<1%),PD,82.9,7,54.7,No,N/A,N/A
+149,PP-0147,Wild-type,Wild-type,Wild-type,49.4,Male,Colon,III,Poor,7.5,Yes,Tislelizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,18.2,Negative (TPS<1%),SD,-14.6,38.6,32.6,Yes,Grade 3-4,Rash
+150,PP-0148,Wild-type,Wild-type,Wild-type,48.7,Male,Rectum,IV,Poor,3.1,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,9.6,Negative (TPS<1%),PR,-65.8,10.4,23.4,No,N/A,N/A
+151,PP-0149,Wild-type,Wild-type,Wild-type,65.6,Female,Colon,III,Moderate,6.1,Yes,Pembrolizumab,First-line,Monotherapy,MSS,5.2,Positive (TPS≥1%),SD,7.3,1.8,41.2,Yes,Grade 1-2,Pneumonitis
+152,PP-0150,Wild-type,Wild-type,Wild-type,63.5,Male,Rectum,III,Moderate,6.6,No,N/A,N/A,N/A,MSS,7.9,Negative (TPS<1%),N/A,,10.8,32,No,N/A,N/A
+153,PP-0151,Wild-type,Wild-type,Wild-type,63.1,Male,Colon,I-II,Moderate,9.1,Yes,Nivolumab,Third-line or later,Monotherapy,MSS,8.1,Positive (TPS≥1%),SD,-25.3,6,16.7,No,N/A,N/A
+154,PP-0152,Wild-type,Wild-type,Wild-type,64,Female,Rectum,IV,Poor,3,Yes,Nivolumab,Second-line,Monotherapy,MSS,10.1,Negative (TPS<1%),CR,-99,7.3,51.4,No,N/A,N/A
+155,PP-0153,Wild-type,Wild-type,Wild-type,54.5,Male,Rectum,I-II,Moderate,1,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,4,Negative (TPS<1%),SD,15.8,7.5,120.1,No,N/A,N/A
+156,PP-0154,Wild-type,Wild-type,Wild-type,62.9,Female,Rectum,IV,Moderate,6.4,Yes,Nivolumab,First-line,Monotherapy,MSS,10.8,Negative (TPS<1%),SD,9.5,13.2,8.2,No,N/A,N/A
+157,PP-0155,Wild-type,Wild-type,Wild-type,63.5,Female,Rectum,IV,Poor,10.1,Yes,Nivolumab,Third-line or later,Monotherapy,MSS,2.1,Negative (TPS<1%),SD,-11.6,9,13.5,No,N/A,N/A
+158,PP-0156,Wild-type,Wild-type,Wild-type,54.2,Female,Colon,IV,Moderate,8.8,Yes,Nivolumab,Second-line,Immunotherapy + Anti-angiogenic,MSS,5.8,Negative (TPS<1%),PR,-36.2,2.1,81.6,Yes,Grade 1-2,Diarrhea/Colitis
+159,PP-0157,Wild-type,Wild-type,Wild-type,78,Male,Rectum,I-II,Poor,6.5,Yes,Tislelizumab,Second-line,Immunotherapy + Chemotherapy,MSS,6.3,Positive (TPS≥1%),PD,33.4,16,34.8,No,N/A,N/A
+160,PP-0158,Wild-type,Wild-type,Wild-type,65.2,Female,Colon,I-II,Moderate,4.9,Yes,Tislelizumab,First-line,Monotherapy,MSS,11,Negative (TPS<1%),SD,-5.6,11,7.5,Yes,Grade 1-2,Rash
+161,PP-0159,Wild-type,Wild-type,Wild-type,49.8,Female,Colon,I-II,Well,7.9,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,8.1,Negative (TPS<1%),SD,16.4,7,44.5,No,N/A,N/A
+162,PP-0160,Wild-type,Wild-type,Wild-type,66.8,Male,Colon,III,Moderate,3.8,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,4,Positive (TPS≥1%),SD,-3.1,4.7,3,No,N/A,N/A
+163,PP-0161,Wild-type,Wild-type,Wild-type,51.8,Male,Colon,I-II,Poor,7.1,Yes,Pembrolizumab,Third-line or later,Monotherapy,MSS,4.9,Negative (TPS<1%),PR,-76.9,8.4,20.3,No,N/A,N/A
+164,PP-0162,Wild-type,Wild-type,Wild-type,68,Female,Rectum,IV,Moderate,7.2,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,8.8,Negative (TPS<1%),PR,-78.4,10.8,40.7,No,N/A,N/A
+165,PP-0163,Wild-type,Wild-type,Wild-type,71.5,Female,Rectum,III,Poor,8.4,No,N/A,N/A,N/A,MSS,7.7,Negative (TPS<1%),N/A,,15.3,27.9,No,N/A,N/A
+166,PP-0164,Wild-type,Wild-type,Wild-type,53.2,Female,Colon,I-II,Poor,12.3,No,N/A,N/A,N/A,MSS,6,Positive (TPS≥1%),N/A,,22.6,6.7,No,N/A,N/A
+167,PP-0165,Wild-type,Wild-type,Wild-type,69.7,Female,Colon,III,Moderate,6.9,No,N/A,N/A,N/A,MSS,6.3,Negative (TPS<1%),N/A,,14,37.5,No,N/A,N/A
+168,PP-0166,Wild-type,Wild-type,Wild-type,64.6,Female,Rectum,III,Poor,4.8,No,N/A,N/A,N/A,MSS,11.3,Positive (TPS≥1%),N/A,,4.1,6.8,Yes,Grade 1-2,Diarrhea/Colitis
+169,PP-0167,Wild-type,Wild-type,Wild-type,68.4,Male,Colon,III,Well,5.9,No,N/A,N/A,N/A,MSS,6.2,Positive (TPS≥1%),N/A,,5.8,13.4,Yes,Grade 1-2,Diarrhea/Colitis
+170,PP-0168,Wild-type,Wild-type,Wild-type,78.3,Male,Colon,III,Moderate,1.9,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,7.7,Negative (TPS<1%),PD,77.9,16.6,13.9,No,N/A,N/A
+171,PP-0169,Wild-type,Wild-type,Wild-type,58.5,Male,Colon,IV,Well,4.4,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,23.7,Negative (TPS<1%),PR,-38.2,5.4,13.9,No,N/A,N/A
+172,PP-0170,Wild-type,Wild-type,Wild-type,53.9,Female,Rectum,III,Poor,5.1,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,3.9,Negative (TPS<1%),PR,-64.9,21.4,22.9,No,N/A,N/A
+173,PP-0171,Wild-type,Wild-type,Wild-type,52.6,Male,Rectum,IV,Moderate,4.8,No,N/A,N/A,N/A,MSS,3.2,Positive (TPS≥1%),N/A,,8.6,20.8,Yes,Grade 3-4,Diarrhea/Colitis
+174,PP-0172,Wild-type,Wild-type,Wild-type,53.3,Female,Colon,IV,Well,6.4,Yes,Sintilimab,First-line,Immunotherapy + Anti-angiogenic,MSS,11.8,Negative (TPS<1%),PR,-61.4,24.2,12.5,No,N/A,N/A
+175,PP-0173,Wild-type,Wild-type,Wild-type,60.1,Female,Colon,I-II,Moderate,4.1,Yes,Nivolumab,First-line,Monotherapy,MSS,5.7,Negative (TPS<1%),PR,-55.6,24.6,26.9,No,N/A,N/A
+176,PP-0174,Wild-type,Wild-type,Wild-type,63.9,Female,Rectum,IV,Moderate,8.6,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,6.8,Negative (TPS<1%),SD,18.4,8.8,167.9,No,N/A,N/A
+177,PP-0175,Wild-type,Wild-type,Wild-type,63.3,Male,Rectum,I-II,Well,6,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,5.4,Negative (TPS<1%),PR,-72.9,4.7,17.1,No,N/A,N/A
+178,PP-0176,Wild-type,Wild-type,Wild-type,68.4,Female,Colon,IV,Poor,6,No,N/A,N/A,N/A,MSI-H,7,Positive (TPS≥1%),N/A,,4.1,48.6,No,N/A,N/A
+179,PP-0177,Wild-type,Wild-type,Wild-type,60.9,Male,Rectum,III,Poor,5.2,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,17.8,Negative (TPS<1%),PR,-48.7,32,86.3,No,N/A,N/A
+180,PP-0178,Wild-type,Wild-type,Wild-type,74.2,Female,Colon,IV,Moderate,6.4,Yes,Tislelizumab,Second-line,Monotherapy,MSS,11.9,Negative (TPS<1%),PR,-38.2,23.1,19.4,No,N/A,N/A
+181,PP-0179,Wild-type,Wild-type,Wild-type,58.4,Male,Colon,IV,Poor,7.9,Yes,Pembrolizumab,Third-line or later,Monotherapy,MSS,12.3,Positive (TPS≥1%),SD,-3.7,7.6,6,No,N/A,N/A
+182,PP-0180,Wild-type,Wild-type,Wild-type,85,Male,Rectum,IV,Moderate,4,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,3.9,Positive (TPS≥1%),SD,-20.8,40.8,33,No,N/A,N/A
+183,PP-0181,Wild-type,Wild-type,Wild-type,66.6,Female,Colon,IV,Poor,4.5,No,N/A,N/A,N/A,MSS,4.5,Positive (TPS≥1%),N/A,,6.9,65.7,No,N/A,N/A
+184,PP-0182,Wild-type,Wild-type,Wild-type,52.9,Male,Rectum,I-II,Moderate,5.3,Yes,Nivolumab,Third-line or later,Monotherapy,MSS,1.9,Positive (TPS≥1%),PR,-64.1,5,31.4,No,N/A,N/A
+185,PP-0183,Wild-type,Wild-type,Wild-type,50.9,Male,Colon,I-II,Moderate,2.9,No,N/A,N/A,N/A,MSS,5.3,Negative (TPS<1%),N/A,,8.7,37.8,No,N/A,N/A
+186,PP-0184,Wild-type,Wild-type,Wild-type,65.2,Female,Colon,III,Well,4.1,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,12.9,Negative (TPS<1%),SD,-18.9,9.4,7.1,No,N/A,N/A
+187,PP-0185,Wild-type,Wild-type,Wild-type,58.7,Female,Rectum,I-II,Poor,4.9,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,10.4,Positive (TPS≥1%),PR,-31.5,10.3,52.5,No,N/A,N/A
+188,PP-0186,Wild-type,Wild-type,Wild-type,67.4,Female,Colon,IV,Moderate,8,Yes,Sintilimab,First-line,Immunotherapy + Anti-angiogenic,MSS,7.2,Positive (TPS≥1%),CR,-92,9.6,42.2,No,N/A,N/A
+189,PP-0187,Wild-type,Wild-type,Wild-type,65.2,Female,Rectum,I-II,Well,6.6,Yes,Nivolumab,Second-line,Monotherapy,MSS,7.9,Negative (TPS<1%),PD,43.8,4.7,22.2,No,N/A,N/A
+190,PP-0188,Wild-type,Wild-type,Wild-type,60.1,Female,Colon,IV,Well,6.4,Yes,Nivolumab,First-line,Monotherapy,MSS,5.7,Negative (TPS<1%),PR,-72.7,6.3,41.3,No,N/A,N/A
+191,PP-0189,Wild-type,Wild-type,Wild-type,53,Male,Colon,IV,Moderate,8,Yes,Nivolumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,8.9,Negative (TPS<1%),SD,1.9,10,39.4,No,N/A,N/A
+192,PP-0190,Wild-type,Wild-type,Wild-type,46.9,Male,Colon,IV,Moderate,5.7,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,11.7,Negative (TPS<1%),PD,95,21,39.5,No,N/A,N/A
+193,PP-0191,Wild-type,Wild-type,Wild-type,56.7,Male,Rectum,I-II,Moderate,6.9,No,N/A,N/A,N/A,MSS,3.6,Negative (TPS<1%),N/A,,11.9,10.2,Yes,Grade 1-2,Diarrhea/Colitis
+194,PP-0192,Wild-type,Wild-type,Wild-type,68.7,Female,Colon,IV,Poor,5.8,Yes,Pembrolizumab,Second-line,Immunotherapy + Anti-angiogenic,MSS,9.3,Negative (TPS<1%),SD,-21.5,9.8,14.8,No,N/A,N/A
+195,PP-0193,Wild-type,Wild-type,Wild-type,62.8,Female,Rectum,IV,Well,6.6,No,N/A,N/A,N/A,MSS,12.8,Positive (TPS≥1%),N/A,,7.7,16.8,No,N/A,N/A
+196,PP-0194,Wild-type,Wild-type,Wild-type,49.3,Male,Colon,III,Moderate,4.7,Yes,Nivolumab,First-line,Monotherapy,MSS,6.5,Negative (TPS<1%),PR,-37.9,4.9,4.7,No,N/A,N/A
+197,PP-0195,Wild-type,Wild-type,Wild-type,62.4,Male,Rectum,III,Well,1,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,11.4,Negative (TPS<1%),PR,-76.4,6.1,26.5,No,N/A,N/A
+198,PP-0196,Wild-type,Wild-type,Wild-type,64.3,Female,Colon,IV,Poor,5.7,Yes,Tislelizumab,Second-line,Monotherapy,MSS,32.7,Negative (TPS<1%),SD,-9.7,3.8,23,No,N/A,N/A
+199,PP-0197,Wild-type,Wild-type,Wild-type,52.7,Male,Rectum,I-II,Poor,9.3,Yes,Pembrolizumab,First-line,Monotherapy,MSS,7.6,Negative (TPS<1%),PD,72,37.1,51.5,No,N/A,N/A
+200,PP-0198,Wild-type,Wild-type,Wild-type,62.2,Female,Rectum,III,Moderate,8.1,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,9.7,Negative (TPS<1%),PR,-32.6,31,31,No,N/A,N/A
+201,PP-0199,Wild-type,Wild-type,Wild-type,61.3,Male,Rectum,III,Moderate,8.2,Yes,Pembrolizumab,First-line,Monotherapy,MSS,5.5,Positive (TPS≥1%),PR,-63.1,22.2,12.7,No,N/A,N/A
+202,PP-0200,Wild-type,Wild-type,Wild-type,50.3,Female,Rectum,I-II,Moderate,8.8,Yes,Pembrolizumab,Third-line or later,Monotherapy,MSS,8.8,Negative (TPS<1%),SD,-26.5,6.2,2.5,Yes,Grade 3-4,Thyroid Dysfunction
+203,PP-0201,Wild-type,Wild-type,Wild-type,64.1,Male,Rectum,III,Moderate,6.2,No,N/A,N/A,N/A,MSS,10.1,Positive (TPS≥1%),N/A,,22.5,77.8,Yes,Grade 1-2,Rash
+204,PP-0202,Wild-type,Wild-type,Wild-type,66,Female,Rectum,I-II,Poor,6.5,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,8.8,Positive (TPS≥1%),SD,-23.1,6.7,18.5,No,N/A,N/A
+205,PP-0203,Wild-type,Wild-type,Wild-type,70.8,Female,Colon,I-II,Moderate,4.6,No,N/A,N/A,N/A,MSS,4.8,Negative (TPS<1%),N/A,,5.8,30.8,No,N/A,N/A
+206,PP-0204,Wild-type,Wild-type,Wild-type,70.5,Female,Colon,I-II,Moderate,5.3,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,8.9,Negative (TPS<1%),SD,-12.2,21.5,5.6,Yes,Grade 3-4,Thyroid Dysfunction
+207,PP-0205,Wild-type,Wild-type,Wild-type,48.1,Female,Rectum,IV,Moderate,7.4,Yes,Nivolumab,Third-line or later,Monotherapy,MSS,16.6,Negative (TPS<1%),PD,84.3,13.1,18.2,Yes,Grade 1-2,Diarrhea/Colitis
+208,PP-0206,Wild-type,Wild-type,Wild-type,52.2,Female,Rectum,III,Poor,8.8,Yes,Tislelizumab,Third-line or later,Immunotherapy + Anti-angiogenic,MSS,10,Negative (TPS<1%),PR,-61.7,10.6,32.8,No,N/A,N/A
+209,PP-0207,Wild-type,Wild-type,Wild-type,65.5,Female,Rectum,IV,Moderate,5.7,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,12.9,Positive (TPS≥1%),SD,-21.7,8.6,20.9,No,N/A,N/A
+210,PP-0208,Wild-type,Wild-type,Wild-type,65.5,Male,Colon,III,Well,5,Yes,Tislelizumab,Second-line,Immunotherapy + Chemotherapy,MSS,7.1,Positive (TPS≥1%),PD,76.6,8.4,49.3,No,N/A,N/A
+211,PP-0209,Wild-type,Wild-type,Wild-type,65.5,Female,Colon,I-II,Moderate,6,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,11.6,Negative (TPS<1%),PR,-61.7,13.1,27.1,No,N/A,N/A
+212,PP-0210,Wild-type,Wild-type,Wild-type,85,Female,Colon,III,Poor,7.4,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,9.2,Negative (TPS<1%),PR,-48.6,4,16.8,Yes,Grade 1-2,Thyroid Dysfunction
+213,PP-0211,Wild-type,Wild-type,Wild-type,66.1,Male,Rectum,III,Well,2.7,Yes,Tislelizumab,Second-line,Monotherapy,MSS,5,Negative (TPS<1%),PR,-30.7,18.4,23.4,No,N/A,N/A
+214,PP-0212,Wild-type,Wild-type,Wild-type,71.2,Female,Colon,I-II,Moderate,1,No,N/A,N/A,N/A,MSS,9.4,Negative (TPS<1%),N/A,,15.5,93.3,No,N/A,N/A
+215,PP-0213,Wild-type,Wild-type,Wild-type,69.6,Female,Colon,IV,Well,4.7,No,N/A,N/A,N/A,MSS,4.9,Negative (TPS<1%),N/A,,20.3,24.5,No,N/A,N/A
+216,PP-0214,Wild-type,Wild-type,Wild-type,66.8,Female,Colon,I-II,Moderate,3.2,Yes,Tislelizumab,First-line,Immunotherapy + Chemotherapy,MSS,5.8,Negative (TPS<1%),PD,51.2,6.9,2.9,No,N/A,N/A
+217,PP-0215,Wild-type,Wild-type,Wild-type,57.9,Male,Colon,III,Moderate,4.8,Yes,Nivolumab,Second-line,Monotherapy,MSI-H,8.8,Positive (TPS≥1%),SD,14.7,8.7,17.5,No,N/A,N/A
+218,PP-0216,Wild-type,Wild-type,Wild-type,67.8,Male,Rectum,IV,Moderate,5.7,Yes,Nivolumab,First-line,Monotherapy,MSS,9.3,Negative (TPS<1%),SD,-20.6,12.9,20.1,No,N/A,N/A
+219,PP-0217,Wild-type,Wild-type,Wild-type,53.7,Female,Colon,I-II,Moderate,5,Yes,Pembrolizumab,First-line,Immunotherapy + Anti-angiogenic,MSS,4.4,Negative (TPS<1%),SD,11.5,7.8,5.5,No,N/A,N/A
+220,PP-0218,Wild-type,Wild-type,Wild-type,58.6,Female,Rectum,I-II,Moderate,9.3,Yes,Sintilimab,First-line,Immunotherapy + Chemotherapy,MSS,13.6,Negative (TPS<1%),SD,2.2,5.1,33.2,No,N/A,N/A
+221,PP-0219,Wild-type,Wild-type,Wild-type,56.3,Male,Colon,IV,Moderate,6.8,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,10.6,Negative (TPS<1%),PD,91.5,32.6,21,No,N/A,N/A
+222,PP-0220,Wild-type,Wild-type,Wild-type,61.6,Female,Colon,III,Poor,6.7,Yes,Sintilimab,First-line,Immunotherapy + Chemotherapy,MSS,5.6,Negative (TPS<1%),PD,27.6,12.3,48.6,No,N/A,N/A
+223,PP-0221,Wild-type,Wild-type,Wild-type,82.1,Female,Colon,I-II,Moderate,7.4,Yes,Pembrolizumab,Third-line or later,Monotherapy,MSS,3.7,Negative (TPS<1%),SD,6.5,5.6,30.4,No,N/A,N/A
+224,PP-0222,Wild-type,Wild-type,Wild-type,43.6,Female,Colon,IV,Poor,3.4,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,7.4,Positive (TPS≥1%),PD,68.5,5.8,45.3,Yes,Grade 1-2,Diarrhea/Colitis
+225,PP-0223,Wild-type,Wild-type,Wild-type,67.1,Female,Colon,I-II,Moderate,8.4,No,N/A,N/A,N/A,MSS,6.4,Negative (TPS<1%),N/A,,10.9,28.8,No,N/A,N/A
+226,PP-0224,Wild-type,Wild-type,Wild-type,46,Male,Colon,IV,Well,5.8,No,N/A,N/A,N/A,MSS,8.5,Positive (TPS≥1%),N/A,,5.7,40,No,N/A,N/A
+227,PP-0225,Wild-type,Wild-type,Wild-type,56.5,Male,Rectum,IV,Moderate,7.5,Yes,Pembrolizumab,Third-line or later,Monotherapy,MSS,6.7,Negative (TPS<1%),PR,-40.1,42.2,10.1,No,N/A,N/A
+228,PP-0226,Wild-type,Wild-type,Wild-type,70.8,Male,Colon,I-II,Moderate,3.5,No,N/A,N/A,N/A,MSS,2.9,Positive (TPS≥1%),N/A,,7.7,27.3,No,N/A,N/A
+229,PP-0227,Wild-type,Wild-type,Wild-type,61.4,Female,Rectum,I-II,Moderate,2.4,No,N/A,N/A,N/A,MSS,6.6,Positive (TPS≥1%),N/A,,17,14.5,No,N/A,N/A
+230,PP-0228,Wild-type,Wild-type,Wild-type,50.9,Male,Rectum,I-II,Well,7.9,Yes,Nivolumab,First-line,Monotherapy,MSS,6.9,Negative (TPS<1%),PD,26.9,1.3,67.3,No,N/A,N/A
+231,PP-0229,Wild-type,Wild-type,Wild-type,54.2,Male,Rectum,I-II,Well,6.9,Yes,Nivolumab,First-line,Monotherapy,MSS,11,Negative (TPS<1%),SD,-20.6,16.7,5.6,No,N/A,N/A
+232,PP-0230,Wild-type,Wild-type,Wild-type,67.1,Male,Colon,I-II,Poor,3.9,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,5.6,Positive (TPS≥1%),SD,-28.1,6.4,79.6,No,N/A,N/A
+233,PP-0231,Wild-type,Wild-type,Wild-type,54.1,Female,Colon,IV,Moderate,4,No,N/A,N/A,N/A,MSS,18.5,Positive (TPS≥1%),N/A,,27,48.1,No,N/A,N/A
+234,PP-0232,Wild-type,Wild-type,Wild-type,62.8,Female,Colon,I-II,Poor,8.6,No,N/A,N/A,N/A,MSS,3.1,Negative (TPS<1%),N/A,,8.7,24.3,No,N/A,N/A
+235,PP-0233,Wild-type,Wild-type,Wild-type,61.2,Male,Colon,III,Moderate,3.3,Yes,Tislelizumab,First-line,Immunotherapy + Chemotherapy,MSS,15.4,Negative (TPS<1%),SD,-2.6,8.9,56,No,N/A,N/A
+236,PP-0234,Wild-type,Wild-type,Wild-type,54.8,Male,Rectum,IV,Moderate,9.8,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,7.2,Negative (TPS<1%),SD,2.8,5.3,11.9,No,N/A,N/A
+237,PP-0235,Wild-type,Wild-type,Wild-type,80.5,Female,Colon,IV,Moderate,3.9,Yes,Nivolumab,First-line,Monotherapy,MSS,12.3,Positive (TPS≥1%),PD,37.2,19.9,21.9,No,N/A,N/A
+238,PP-0236,Wild-type,Wild-type,Wild-type,66.6,Male,Colon,III,Moderate,7.5,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Anti-angiogenic,MSS,8.3,Negative (TPS<1%),PR,-37.4,25.7,13.3,No,N/A,N/A
+239,PP-0237,Wild-type,Wild-type,Wild-type,42.2,Male,Rectum,I-II,Moderate,5.2,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,14.1,Positive (TPS≥1%),PR,-31.3,9.4,10.9,No,N/A,N/A
+240,PP-0238,Wild-type,Wild-type,Wild-type,62.5,Male,Rectum,III,Moderate,7.4,No,N/A,N/A,N/A,MSS,6.6,Positive (TPS≥1%),N/A,,9.9,7,Yes,Grade 3-4,Thyroid Dysfunction
+241,PP-0239,Wild-type,Wild-type,Wild-type,54.7,Male,Colon,III,Well,4.7,Yes,Sintilimab,First-line,Monotherapy,MSS,4.6,Negative (TPS<1%),PD,60.1,7,7.2,No,N/A,N/A
+242,PP-0240,Wild-type,Wild-type,Wild-type,68.6,Male,Colon,III,Moderate,5.6,No,N/A,N/A,N/A,MSS,16.3,Negative (TPS<1%),N/A,,15.9,40.3,Yes,Grade 3-4,Hepatitis
+243,PP-0241,Wild-type,Wild-type,Wild-type,53.5,Male,Colon,I-II,Moderate,6.1,No,N/A,N/A,N/A,MSI-H,7.6,Negative (TPS<1%),N/A,,2.9,66,No,N/A,N/A
+244,PP-0242,Wild-type,Wild-type,Wild-type,59.7,Male,Colon,IV,Poor,3.7,No,N/A,N/A,N/A,MSS,8.9,Negative (TPS<1%),N/A,,56.3,23.6,No,N/A,N/A
+245,PP-0243,Wild-type,Wild-type,Wild-type,65.4,Female,Colon,III,Poor,7.7,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,14.8,Negative (TPS<1%),PD,27.8,6.3,217.4,No,N/A,N/A
+246,PP-0244,Wild-type,Wild-type,Wild-type,68.8,Male,Colon,I-II,Poor,4.8,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,4.8,Negative (TPS<1%),SD,1.6,3.9,23.1,No,N/A,N/A
+247,PP-0245,Wild-type,Wild-type,Wild-type,49.8,Female,Colon,III,Poor,5.5,Yes,Tislelizumab,First-line,Monotherapy,MSS,10.8,Negative (TPS<1%),SD,15.6,11.1,66.6,No,N/A,N/A
+248,PP-0246,Wild-type,Wild-type,Wild-type,57.7,Female,Colon,III,Moderate,3.7,Yes,Nivolumab,First-line,Immunotherapy + Anti-angiogenic,MSS,6,Negative (TPS<1%),PR,-52.5,12.6,15.2,Yes,Grade 1-2,Thyroid Dysfunction
+249,PP-0247,Wild-type,Wild-type,Wild-type,56.4,Male,Colon,IV,Moderate,1,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,7.5,Negative (TPS<1%),SD,2.3,5,17.3,No,N/A,N/A
+250,PP-0248,Wild-type,Wild-type,Wild-type,54.8,Female,Colon,IV,Poor,5.6,Yes,Pembrolizumab,Third-line or later,Monotherapy,MSS,8.3,Negative (TPS<1%),PR,-61.8,4.8,23.6,No,N/A,N/A
+251,PP-0249,Wild-type,Wild-type,Wild-type,77,Male,Colon,IV,Moderate,11.5,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,3.8,Negative (TPS<1%),PD,35.6,6.6,6.9,No,N/A,N/A
+252,PP-0250,Wild-type,Wild-type,Wild-type,64.5,Female,Rectum,I-II,Moderate,7.8,Yes,Tislelizumab,Third-line or later,Monotherapy,MSS,5.4,Positive (TPS≥1%),PD,65,23.6,15.2,No,N/A,N/A
+253,PP-0251,Wild-type,Wild-type,Wild-type,49.2,Male,Rectum,III,Well,6,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Anti-angiogenic,MSS,15.7,Negative (TPS<1%),PD,77.1,4,19.8,No,N/A,N/A
+254,PP-0252,Wild-type,Wild-type,Wild-type,69.2,Male,Colon,III,Moderate,5.4,Yes,Pembrolizumab,Second-line,Monotherapy,MSI-H,12.5,Positive (TPS≥1%),PR,-51.6,10.3,5.6,Yes,Grade 1-2,Pneumonitis
+255,PP-0253,Wild-type,Wild-type,Wild-type,80.3,Male,Colon,I-II,Moderate,6.1,Yes,Tislelizumab,First-line,Monotherapy,MSS,7.8,Negative (TPS<1%),PD,54.6,12.4,9.8,No,N/A,N/A
+256,PP-0254,Wild-type,Wild-type,Wild-type,70.3,Female,Colon,I-II,Poor,7.3,Yes,Tislelizumab,First-line,Immunotherapy + Chemotherapy,MSS,9,Positive (TPS≥1%),PD,56.2,32.5,34.5,Yes,Grade 1-2,Hepatitis
+257,PP-0255,Wild-type,Wild-type,Wild-type,46.8,Male,Rectum,IV,Moderate,3.3,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,6.9,Negative (TPS<1%),PR,-60.5,7.4,12.5,No,N/A,N/A
+258,PP-0256,Wild-type,Wild-type,Wild-type,56.3,Female,Rectum,I-II,Moderate,8.6,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,15.8,Negative (TPS<1%),PD,45.6,9.1,37.1,No,N/A,N/A
+259,PP-0257,Wild-type,Wild-type,Wild-type,72.5,Male,Colon,III,Poor,7.6,Yes,Tislelizumab,Second-line,Monotherapy,MSS,7.2,Positive (TPS≥1%),PD,90.5,9.6,19.1,No,N/A,N/A
+260,PP-0258,Wild-type,Wild-type,Wild-type,54.3,Female,Rectum,I-II,Well,7.7,Yes,Pembrolizumab,First-line,Monotherapy,MSS,9,Negative (TPS<1%),SD,-25,10.2,14,No,N/A,N/A
+261,PP-0259,Wild-type,Wild-type,Wild-type,64.9,Male,Colon,I-II,Moderate,7,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,14.2,Negative (TPS<1%),PD,44.9,7.7,4.3,No,N/A,N/A
+262,PP-0260,Wild-type,Wild-type,Wild-type,67.9,Female,Colon,I-II,Well,6,No,N/A,N/A,N/A,MSS,5.4,Negative (TPS<1%),N/A,,19.4,28.8,No,N/A,N/A
+263,PP-0261,Wild-type,Wild-type,Wild-type,52.3,Male,Rectum,IV,Moderate,7.5,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,17.4,Negative (TPS<1%),PD,55.4,5.7,103.7,No,N/A,N/A
+264,PP-0262,Wild-type,Wild-type,Wild-type,60.3,Male,Rectum,IV,Poor,7.4,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,3.7,Negative (TPS<1%),SD,8.3,10.4,9.9,No,N/A,N/A
+265,PP-0263,Wild-type,Wild-type,Wild-type,31,Male,Rectum,IV,Moderate,5.2,Yes,Tislelizumab,Third-line or later,Monotherapy,MSS,18.1,Positive (TPS≥1%),SD,-7.7,17.9,31.2,No,N/A,N/A
+266,PP-0264,Wild-type,Wild-type,Wild-type,51.4,Male,Rectum,III,Poor,4.7,Yes,Pembrolizumab,First-line,Monotherapy,MSS,6.6,Negative (TPS<1%),SD,-11.4,12.9,16.1,No,N/A,N/A
+267,PP-0265,Wild-type,Wild-type,Wild-type,58.5,Female,Colon,I-II,Moderate,6.2,Yes,Nivolumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,7.1,Positive (TPS≥1%),SD,9.8,13.4,18.4,No,N/A,N/A
+268,PP-0266,Wild-type,Wild-type,Wild-type,49.3,Male,Rectum,III,Poor,9.6,Yes,Tislelizumab,First-line,Monotherapy,MSI-H,3.1,Positive (TPS≥1%),SD,-3.8,14.5,4.9,No,N/A,N/A
+269,PP-0267,Wild-type,Wild-type,Wild-type,75.8,Female,Colon,III,Moderate,3.2,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,6.4,Positive (TPS≥1%),SD,-16.1,7.2,90,No,N/A,N/A
+270,PP-0268,Wild-type,Wild-type,Wild-type,47.6,Male,Rectum,IV,Poor,2.6,Yes,Pembrolizumab,First-line,Immunotherapy + Anti-angiogenic,MSS,4.8,Negative (TPS<1%),SD,15.8,5.7,14,No,N/A,N/A
+271,PP-0269,Wild-type,Wild-type,Wild-type,56.8,Female,Colon,I-II,Well,6.4,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Anti-angiogenic,MSS,5.9,Negative (TPS<1%),PD,66.2,7.2,8.6,No,N/A,N/A
+272,PP-0270,Wild-type,Wild-type,Wild-type,62,Male,Rectum,III,Poor,6.1,Yes,Tislelizumab,Second-line,Immunotherapy + Chemotherapy,MSS,7.5,Positive (TPS≥1%),SD,-27.6,2.1,18.9,No,N/A,N/A
+273,PP-0271,Wild-type,Wild-type,Wild-type,74.1,Male,Colon,I-II,Moderate,6.4,Yes,Tislelizumab,First-line,Immunotherapy + Chemotherapy,MSS,12.9,Positive (TPS≥1%),SD,-4.5,10.8,21.8,No,N/A,N/A
+274,PP-0272,Wild-type,Wild-type,Wild-type,47.6,Female,Rectum,I-II,Moderate,6.6,No,N/A,N/A,N/A,MSS,8.9,Negative (TPS<1%),N/A,,8.9,23.5,No,N/A,N/A
+275,PP-0273,Wild-type,Wild-type,Wild-type,71.5,Male,Colon,IV,Poor,5.5,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,9.3,Positive (TPS≥1%),SD,-11.7,20.1,19.5,No,N/A,N/A
+276,PP-0274,Wild-type,Wild-type,Wild-type,60.9,Male,Rectum,III,Moderate,9.4,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,4.6,Positive (TPS≥1%),PR,-70.3,6.6,18.1,No,N/A,N/A
+277,PP-0275,Wild-type,Wild-type,Wild-type,51.8,Female,Colon,III,Poor,2.3,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,5.2,Positive (TPS≥1%),PD,52.7,14.7,70.2,No,N/A,N/A
+278,PP-0276,Wild-type,Wild-type,Wild-type,65.1,Female,Colon,III,Well,4.1,Yes,Tislelizumab,Second-line,Immunotherapy + Chemotherapy,MSS,19.7,Negative (TPS<1%),SD,-26.5,6.3,24.6,No,N/A,N/A
+279,PP-0277,Wild-type,Wild-type,Wild-type,62.6,Male,Colon,III,Moderate,5.8,Yes,Pembrolizumab,Third-line or later,Monotherapy,MSS,5.5,Negative (TPS<1%),PR,-44.1,12.4,10.3,No,N/A,N/A
+280,PP-0278,Wild-type,Wild-type,Wild-type,55.3,Male,Colon,IV,Moderate,2.2,Yes,Tislelizumab,Third-line or later,Monotherapy,MSS,18.3,Negative (TPS<1%),SD,-4.6,9.9,7,No,N/A,N/A
+281,PP-0279,Wild-type,Wild-type,Wild-type,61.4,Female,Rectum,IV,Well,5.6,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,7.1,Negative (TPS<1%),PR,-42.8,2.8,30.4,No,N/A,N/A
+282,PP-0280,Wild-type,Wild-type,Wild-type,57.3,Male,Colon,IV,Moderate,9.8,Yes,Tislelizumab,First-line,Monotherapy,MSS,8,Negative (TPS<1%),PR,-70.5,7.5,26.7,No,N/A,N/A
+283,PP-0281,Wild-type,Wild-type,Wild-type,61.8,Male,Rectum,IV,Well,6,Yes,Sintilimab,Second-line,Immunotherapy + Chemotherapy,MSS,13.7,Negative (TPS<1%),SD,-15.3,9.7,10.4,Yes,Grade 1-2,Thyroid Dysfunction
+284,PP-0282,Wild-type,Wild-type,Wild-type,66.9,Male,Colon,I-II,Moderate,6.5,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,15.1,Negative (TPS<1%),PR,-47.7,9.5,8.5,No,N/A,N/A
+285,PP-0283,Wild-type,Wild-type,Wild-type,75.4,Female,Colon,IV,Moderate,3.1,No,N/A,N/A,N/A,MSS,7.6,Negative (TPS<1%),N/A,,25.9,7.7,No,N/A,N/A
+286,PP-0284,Wild-type,Wild-type,Wild-type,49.4,Female,Rectum,III,Moderate,4.6,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,6.6,Negative (TPS<1%),SD,10.6,8.5,9.9,No,N/A,N/A
+287,PP-0285,Wild-type,Wild-type,Wild-type,80.4,Male,Rectum,I-II,Moderate,5.1,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,7.8,Positive (TPS≥1%),SD,-25.5,14.6,17.4,No,N/A,N/A
+288,PP-0286,Wild-type,Wild-type,Wild-type,42.8,Male,Colon,IV,Moderate,5.3,Yes,Pembrolizumab,Second-line,Monotherapy,MSI-H,9.5,Negative (TPS<1%),PR,-31,6.8,44.9,Yes,Grade 1-2,Rash
+289,PP-0287,Wild-type,Wild-type,Wild-type,59.4,Male,Colon,I-II,Moderate,8.9,Yes,Nivolumab,Second-line,Monotherapy,MSS,12.5,Negative (TPS<1%),SD,5.1,10,34.3,No,N/A,N/A
+290,PP-0288,Wild-type,Wild-type,Wild-type,66.2,Female,Rectum,IV,Well,7.3,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,8,Negative (TPS<1%),CR,-94.8,4.9,7.4,No,N/A,N/A
+291,PP-0289,Wild-type,Wild-type,Wild-type,63.4,Male,Colon,III,Poor,3.4,Yes,Tislelizumab,First-line,Immunotherapy + Chemotherapy,MSS,10.9,Negative (TPS<1%),PR,-51.5,10.6,17.6,Yes,Grade 3-4,Rash
+292,PP-0290,Wild-type,Wild-type,Wild-type,55.1,Male,Rectum,IV,Poor,6.6,Yes,Pembrolizumab,Second-line,Immunotherapy + Anti-angiogenic,MSI-H,18.1,Negative (TPS<1%),PD,97.5,15.2,21.3,No,N/A,N/A
+293,PP-0291,Wild-type,Wild-type,Wild-type,58.9,Female,Rectum,IV,Moderate,7.1,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,9.7,Positive (TPS≥1%),SD,-7,11.3,6.2,No,N/A,N/A
+294,PP-0292,Wild-type,Wild-type,Wild-type,56.3,Male,Rectum,IV,Moderate,8.6,Yes,Pembrolizumab,First-line,Monotherapy,MSS,9.3,Negative (TPS<1%),PD,73.9,36.8,19.9,No,N/A,N/A
+295,PP-0293,Wild-type,Wild-type,Wild-type,55.4,Female,Colon,IV,Poor,9.6,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,3.7,Negative (TPS<1%),PR,-56.7,16,11.6,No,N/A,N/A
+296,PP-0294,Wild-type,Wild-type,Wild-type,68.6,Male,Rectum,III,Well,3.7,No,N/A,N/A,N/A,MSS,2.1,Negative (TPS<1%),N/A,,12.2,8,No,N/A,N/A
+297,PP-0295,Wild-type,Wild-type,Wild-type,64.1,Male,Colon,I-II,Well,4.1,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,9.7,Negative (TPS<1%),PR,-56.5,13.4,17.1,No,N/A,N/A
+298,PP-0296,Wild-type,Wild-type,Wild-type,54.4,Male,Colon,III,Moderate,3.1,Yes,Sintilimab,First-line,Immunotherapy + Chemotherapy,MSI-H,7.6,Negative (TPS<1%),SD,-1.1,10,39.7,Yes,Grade 3-4,Rash
+299,PP-0297,Wild-type,Wild-type,Wild-type,69.1,Female,Colon,I-II,Poor,5.5,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,6.2,Positive (TPS≥1%),SD,-21.1,4.1,13.1,No,N/A,N/A
+300,PP-0298,Wild-type,Wild-type,Wild-type,63.6,Female,Colon,IV,Well,7.1,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,9,Negative (TPS<1%),SD,10.8,13.5,121.6,No,N/A,N/A
+301,PP-0299,Wild-type,Wild-type,Wild-type,68.3,Female,Rectum,III,Moderate,8.3,No,N/A,N/A,N/A,MSS,7.8,Positive (TPS≥1%),N/A,,8.9,36.4,No,N/A,N/A
+302,PP-0300,Wild-type,Wild-type,Wild-type,66.6,Male,Rectum,IV,Poor,5.8,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,14.1,Negative (TPS<1%),SD,-12.8,9.1,107.4,No,N/A,N/A
+303,PP-0301,Wild-type,Wild-type,Wild-type,53.2,Female,Rectum,I-II,Poor,5.3,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,8.4,Negative (TPS<1%),PD,93,2.9,24.5,No,N/A,N/A
+304,PP-0302,Wild-type,Wild-type,Wild-type,55.6,Male,Colon,I-II,Moderate,6.3,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,5.5,Negative (TPS<1%),PR,-78,3.1,3.1,No,N/A,N/A
+305,PP-0303,Wild-type,Wild-type,Wild-type,67.7,Male,Colon,IV,Well,4.1,Yes,Tislelizumab,Second-line,Immunotherapy + Chemotherapy,MSS,13.1,Negative (TPS<1%),PD,86.2,12.1,25.4,No,N/A,N/A
+306,PP-0304,Wild-type,Wild-type,Wild-type,66.4,Female,Colon,I-II,Poor,10.8,Yes,Sintilimab,First-line,Monotherapy,MSS,7.2,Negative (TPS<1%),PD,91.2,8,20.9,No,N/A,N/A
+307,PP-0305,Wild-type,Wild-type,Wild-type,60.6,Male,Rectum,I-II,Moderate,2.3,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,10.4,Negative (TPS<1%),SD,-3.6,85.7,18.5,No,N/A,N/A
+308,PP-0306,Wild-type,Wild-type,Wild-type,61.9,Male,Colon,I-II,Well,6.4,Yes,Nivolumab,Second-line,Monotherapy,MSS,6.3,Negative (TPS<1%),CR,-97.5,14,13.5,No,N/A,N/A
+309,PP-0307,Wild-type,Wild-type,Wild-type,72.6,Male,Rectum,IV,Well,10.7,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSI-H,5.8,Negative (TPS<1%),SD,1.2,12,18.8,No,N/A,N/A
+310,PP-0308,Wild-type,Wild-type,Wild-type,55.4,Male,Rectum,IV,Poor,6,Yes,Nivolumab,First-line,Monotherapy,MSS,8.3,Negative (TPS<1%),SD,6.6,7.4,97.3,No,N/A,N/A
+311,PP-0309,Wild-type,Wild-type,Wild-type,65.8,Male,Colon,I-II,Moderate,5.6,No,N/A,N/A,N/A,MSS,8.1,Negative (TPS<1%),N/A,,22.3,25.3,No,N/A,N/A
+312,PP-0310,Wild-type,Wild-type,Wild-type,58.9,Female,Rectum,I-II,Poor,5.2,No,N/A,N/A,N/A,MSI-H,10.2,Positive (TPS≥1%),N/A,,2,17,No,N/A,N/A
+313,PP-0311,Wild-type,Wild-type,Wild-type,58.8,Male,Colon,I-II,Poor,5.6,No,N/A,N/A,N/A,MSS,7,Negative (TPS<1%),N/A,,65,18.9,No,N/A,N/A
+314,PP-0312,Wild-type,Wild-type,Wild-type,70.9,Female,Rectum,IV,Moderate,9.2,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Anti-angiogenic,MSI-H,3.2,Negative (TPS<1%),SD,-1.9,21.2,71.9,No,N/A,N/A
+315,PP-0313,Wild-type,Wild-type,Wild-type,68.4,Female,Rectum,IV,Moderate,1,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,6.4,Positive (TPS≥1%),PR,-59.3,11.4,11.6,No,N/A,N/A
+316,PP-0314,Wild-type,Wild-type,Wild-type,68.3,Male,Colon,I-II,Moderate,9.5,No,N/A,N/A,N/A,MSS,11.9,Positive (TPS≥1%),N/A,,1.8,39.2,No,N/A,N/A
+317,PP-0315,Wild-type,Wild-type,Wild-type,72.8,Male,Colon,I-II,Moderate,2.7,Yes,Nivolumab,Third-line or later,Monotherapy,MSS,6.9,Negative (TPS<1%),PD,75.5,5.5,26.1,No,N/A,N/A
+318,PP-0316,Wild-type,Wild-type,Wild-type,61,Male,Rectum,I-II,Moderate,5.4,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,7.1,Negative (TPS<1%),PD,42.2,4.1,18.4,No,N/A,N/A
+319,PP-0317,Wild-type,Wild-type,Wild-type,67.1,Female,Rectum,IV,Poor,5,No,N/A,N/A,N/A,MSS,13.1,Negative (TPS<1%),N/A,,10,28.1,No,N/A,N/A
+320,PP-0318,Wild-type,Wild-type,Wild-type,57.9,Male,Colon,IV,Moderate,7.4,No,N/A,N/A,N/A,MSS,5.6,Negative (TPS<1%),N/A,,4.5,59.1,No,N/A,N/A
+321,PP-0319,Wild-type,Wild-type,Wild-type,63.8,Female,Rectum,I-II,Poor,2.3,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,3.7,Positive (TPS≥1%),SD,-13.2,6.5,5.9,No,N/A,N/A
+322,PP-0320,Wild-type,Wild-type,Wild-type,59.6,Male,Rectum,I-II,Moderate,7.1,Yes,Tislelizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,7.4,Negative (TPS<1%),SD,12.1,9.1,23.3,Yes,Grade 3-4,Diarrhea/Colitis
+323,PP-0321,Wild-type,Wild-type,Wild-type,61.7,Female,Rectum,I-II,Moderate,10.7,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSI-H,6.3,Positive (TPS≥1%),SD,13.4,11,67.5,No,N/A,N/A
+324,PP-0322,Wild-type,Wild-type,Wild-type,66.3,Male,Colon,IV,Moderate,2.9,No,N/A,N/A,N/A,MSS,4.9,Negative (TPS<1%),N/A,,8.3,20.6,Yes,Grade 1-2,Thyroid Dysfunction
+325,PP-0323,Wild-type,Wild-type,Wild-type,53.3,Male,Rectum,I-II,Moderate,6.4,No,N/A,N/A,N/A,MSS,7.3,Negative (TPS<1%),N/A,,4.5,43.8,No,N/A,N/A
+326,PP-0324,Wild-type,Wild-type,Wild-type,80,Female,Rectum,IV,Moderate,4.5,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,10.2,Positive (TPS≥1%),PR,-36.3,11.1,16.2,No,N/A,N/A
+327,PP-0325,Wild-type,Wild-type,Wild-type,51.5,Female,Colon,III,Moderate,7,Yes,Pembrolizumab,First-line,Monotherapy,MSS,8,Negative (TPS<1%),PR,-35.6,2.6,72.1,No,N/A,N/A
+328,PP-0326,Wild-type,Wild-type,Wild-type,49.6,Male,Colon,III,Moderate,6,No,N/A,N/A,N/A,MSS,9.3,Positive (TPS≥1%),N/A,,4.1,14.1,No,N/A,N/A
+329,PP-0327,Wild-type,Wild-type,Wild-type,71.5,Female,Rectum,I-II,Well,4.5,Yes,Pembrolizumab,First-line,Immunotherapy + Anti-angiogenic,MSS,19.8,Negative (TPS<1%),SD,-13.9,12.6,8.7,No,N/A,N/A
+330,PP-0328,Wild-type,Wild-type,Wild-type,68.1,Male,Colon,I-II,Moderate,7.1,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,6.7,Negative (TPS<1%),SD,16.2,3.4,4.2,No,N/A,N/A
+331,PP-0329,Wild-type,Wild-type,Wild-type,66.5,Female,Rectum,III,Moderate,10.2,No,N/A,N/A,N/A,MSS,9.2,Negative (TPS<1%),N/A,,16.2,14.7,Yes,Grade 1-2,Rash
+332,PP-0330,Wild-type,Wild-type,Wild-type,66.6,Female,Colon,IV,Moderate,5.6,Yes,Sintilimab,Second-line,Immunotherapy + Chemotherapy,MSS,6.2,Positive (TPS≥1%),PR,-62.4,76.1,10.2,No,N/A,N/A
+333,PP-0331,Wild-type,Wild-type,Wild-type,60.7,Male,Colon,IV,Poor,7.7,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,5.2,Positive (TPS≥1%),PD,51.7,5.1,14.4,No,N/A,N/A
+334,PP-0332,Wild-type,Wild-type,Wild-type,52.5,Male,Rectum,III,Moderate,3,Yes,Nivolumab,Second-line,Monotherapy,MSI-H,6,Negative (TPS<1%),PR,-58.8,11.6,15.6,Yes,Grade 1-2,Diarrhea/Colitis
+335,PP-0333,Wild-type,Wild-type,Wild-type,61.5,Male,Colon,I-II,Moderate,3.8,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,6.3,Negative (TPS<1%),SD,14.9,15,10.4,No,N/A,N/A
+336,PP-0334,Wild-type,Wild-type,Wild-type,54.6,Female,Colon,IV,Moderate,7.1,No,N/A,N/A,N/A,MSS,9.6,Negative (TPS<1%),N/A,,3.7,5.4,Yes,Grade 1-2,Thyroid Dysfunction
+337,PP-0335,Wild-type,Wild-type,Wild-type,69.8,Female,Colon,IV,Moderate,9.4,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSI-H,25.9,Negative (TPS<1%),PD,60.4,2.1,15,No,N/A,N/A
+338,PP-0336,Wild-type,Wild-type,Wild-type,59.4,Male,Rectum,I-II,Well,6.8,No,N/A,N/A,N/A,MSS,5.6,Positive (TPS≥1%),N/A,,7.9,13.7,No,N/A,N/A
+339,PP-0337,Wild-type,Wild-type,Wild-type,53.2,Male,Colon,IV,Moderate,5.3,Yes,Tislelizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,6.5,Positive (TPS≥1%),PD,57.2,23.4,60.6,No,N/A,N/A
+340,PP-0338,Wild-type,Wild-type,Wild-type,57.8,Female,Colon,III,Moderate,6,Yes,Nivolumab,Second-line,Monotherapy,MSS,7.8,Negative (TPS<1%),PR,-66.9,7.8,5.4,No,N/A,N/A
+341,PP-0339,Wild-type,Wild-type,Wild-type,64.6,Female,Rectum,III,Moderate,3.1,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,9.8,Negative (TPS<1%),SD,-21.5,6.6,14,No,N/A,N/A
+342,PP-0340,Wild-type,Wild-type,Wild-type,55.6,Female,Colon,IV,Well,7.4,Yes,Nivolumab,Third-line or later,Monotherapy,MSS,9.1,Negative (TPS<1%),PD,81.3,6.2,13,No,N/A,N/A
+343,PP-0341,Wild-type,Wild-type,Wild-type,53.2,Male,Rectum,IV,Well,8,Yes,Pembrolizumab,Third-line or later,Monotherapy,MSI-H,15.2,Negative (TPS<1%),PR,-50.5,6.2,16.7,No,N/A,N/A
+344,PP-0342,Wild-type,Wild-type,Wild-type,63,Male,Colon,IV,Moderate,5,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,2.4,Negative (TPS<1%),PD,95.3,6.3,26.8,No,N/A,N/A
+345,PP-0343,Wild-type,Wild-type,Wild-type,63.1,Male,Rectum,I-II,Poor,4.9,Yes,Pembrolizumab,First-line,Monotherapy,MSS,2.4,Positive (TPS≥1%),PD,61.2,12.6,11,No,N/A,N/A
+346,PP-0344,Wild-type,Wild-type,Wild-type,56.1,Female,Colon,I-II,Moderate,6.6,Yes,Nivolumab,Second-line,Monotherapy,MSS,6.2,Negative (TPS<1%),PD,65,23.9,10.4,No,N/A,N/A
+347,PP-0345,Wild-type,Wild-type,Wild-type,56.5,Male,Rectum,IV,Moderate,5,Yes,Nivolumab,Third-line or later,Monotherapy,MSI-H,13.8,Negative (TPS<1%),SD,-23.5,3.2,30.8,No,N/A,N/A
+348,PP-0346,Wild-type,Wild-type,Wild-type,62.9,Female,Colon,I-II,Moderate,5.8,Yes,Nivolumab,Second-line,Monotherapy,MSS,3.7,Positive (TPS≥1%),PR,-53.5,5.5,29.4,No,N/A,N/A
+349,PP-0347,Wild-type,Wild-type,Wild-type,47.5,Male,Colon,III,Moderate,10.8,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,1.8,Negative (TPS<1%),PR,-78.9,1.8,69.2,No,N/A,N/A
+350,PP-0348,Wild-type,Wild-type,Wild-type,47.9,Female,Colon,III,Moderate,5.4,Yes,Tislelizumab,Second-line,Immunotherapy + Chemotherapy,MSS,10.6,Positive (TPS≥1%),PD,22.6,15.7,6.8,No,N/A,N/A
+351,PP-0349,Wild-type,Wild-type,Wild-type,54.2,Female,Colon,III,Moderate,5.2,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,9,Negative (TPS<1%),SD,-3.1,3.5,86.5,No,N/A,N/A
+352,PP-0350,Wild-type,Wild-type,Wild-type,58.8,Female,Colon,III,Moderate,4.5,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,4.6,Negative (TPS<1%),PD,58.7,5.8,11.6,No,N/A,N/A
+353,PP-0351,Wild-type,Wild-type,Wild-type,63.7,Male,Colon,IV,Well,7.7,Yes,Pembrolizumab,Third-line or later,Monotherapy,MSS,4.9,Negative (TPS<1%),PR,-52.4,2,17.1,No,N/A,N/A
+354,PP-0352,Wild-type,Wild-type,Wild-type,74.4,Male,Rectum,I-II,Well,5.6,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,4.9,Positive (TPS≥1%),PD,99.7,8.4,40.2,Yes,Grade 1-2,Diarrhea/Colitis
+355,PP-0353,Wild-type,Wild-type,Wild-type,68.7,Male,Colon,I-II,Moderate,4.5,No,N/A,N/A,N/A,MSS,8.5,Negative (TPS<1%),N/A,,3.7,6.7,No,N/A,N/A
+356,PP-0354,Wild-type,Wild-type,Wild-type,59.3,Female,Colon,I-II,Well,9,No,N/A,N/A,N/A,MSS,5.8,Negative (TPS<1%),N/A,,13.4,50.8,No,N/A,N/A
+357,PP-0355,Wild-type,Wild-type,Wild-type,60.6,Female,Rectum,IV,Well,9.3,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,10.2,Negative (TPS<1%),SD,-13.6,3.3,53.9,No,N/A,N/A
+358,PP-0356,Wild-type,Wild-type,Wild-type,51.6,Female,Rectum,IV,Moderate,4.6,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,1.9,Negative (TPS<1%),PD,35.3,10.1,54.4,No,N/A,N/A
+359,PP-0357,Wild-type,Wild-type,Wild-type,60.6,Female,Colon,I-II,Poor,1.7,No,N/A,N/A,N/A,MSI-H,5.2,Positive (TPS≥1%),N/A,,9.3,3,No,N/A,N/A
+360,PP-0358,Wild-type,Wild-type,Wild-type,58.1,Female,Colon,IV,Moderate,8.3,Yes,Pembrolizumab,Third-line or later,Monotherapy,MSS,4.6,Negative (TPS<1%),SD,-9.5,8.8,53,No,N/A,N/A
+361,PP-0359,Wild-type,Wild-type,Wild-type,63.8,Male,Colon,IV,Moderate,4.4,No,N/A,N/A,N/A,MSS,7,Negative (TPS<1%),N/A,,5.2,16.6,No,N/A,N/A
+362,PP-0360,Wild-type,Wild-type,Wild-type,53.2,Female,Rectum,IV,Moderate,7.8,No,N/A,N/A,N/A,MSS,6.1,Negative (TPS<1%),N/A,,8.7,2.2,No,N/A,N/A
+363,PP-0361,Wild-type,Wild-type,Wild-type,65.6,Male,Rectum,IV,Poor,1.5,No,N/A,N/A,N/A,MSS,11.9,Positive (TPS≥1%),N/A,,31.6,11,No,N/A,N/A
+364,PP-0362,Wild-type,Wild-type,Wild-type,74.9,Male,Colon,I-II,Moderate,8.1,Yes,Pembrolizumab,Second-line,Immunotherapy + Anti-angiogenic,MSS,3.2,Positive (TPS≥1%),PR,-62.6,14,21.2,No,N/A,N/A
+365,PP-0363,Wild-type,Wild-type,Wild-type,59.8,Female,Rectum,IV,Well,3.2,Yes,Pembrolizumab,First-line,Monotherapy,MSS,8.2,Positive (TPS≥1%),PR,-45.7,23.6,31.4,No,N/A,N/A
+366,PP-0364,Wild-type,Wild-type,Wild-type,64.5,Male,Rectum,III,Moderate,7.7,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,10.6,Negative (TPS<1%),PD,41.4,8.3,11.1,No,N/A,N/A
+367,PP-0365,Wild-type,Wild-type,Wild-type,67.1,Male,Rectum,IV,Well,6,Yes,Sintilimab,Second-line,Monotherapy,MSS,20.2,Negative (TPS<1%),PD,24.4,17.1,5.1,No,N/A,N/A
+368,PP-0366,Wild-type,Wild-type,Wild-type,57.1,Female,Rectum,IV,Moderate,3.8,No,N/A,N/A,N/A,MSI-H,6.3,Negative (TPS<1%),N/A,,15.4,9.4,No,N/A,N/A
+369,PP-0367,Wild-type,Wild-type,Wild-type,62.9,Male,Colon,IV,Moderate,5.1,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,9.4,Negative (TPS<1%),SD,-25.6,23.5,25.8,No,N/A,N/A
+370,PP-0368,Wild-type,Wild-type,Wild-type,60.9,Female,Colon,IV,Poor,7.6,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,3.2,Negative (TPS<1%),PD,81.3,15.4,24.2,No,N/A,N/A
+371,PP-0369,Wild-type,Wild-type,Wild-type,61.7,Male,Colon,I-II,Moderate,6.2,No,N/A,N/A,N/A,MSS,2.4,Negative (TPS<1%),N/A,,2.9,11.4,No,N/A,N/A
+372,PP-0370,Wild-type,Wild-type,Wild-type,53.7,Male,Colon,III,Moderate,7.3,No,N/A,N/A,N/A,MSS,12.2,Negative (TPS<1%),N/A,,15.7,25.9,Yes,Grade 1-2,Rash
+373,PP-0371,Wild-type,Wild-type,Wild-type,61,Male,Colon,IV,Poor,10.5,No,N/A,N/A,N/A,MSI-H,8,Positive (TPS≥1%),N/A,,22.4,31.3,No,N/A,N/A
+374,PP-0372,Wild-type,Wild-type,Wild-type,65.4,Male,Rectum,IV,Well,2.4,No,N/A,N/A,N/A,MSS,14.4,Negative (TPS<1%),N/A,,5,12,No,N/A,N/A
+375,PP-0373,Wild-type,Wild-type,Wild-type,74.2,Female,Colon,I-II,Moderate,9.7,Yes,Nivolumab,Second-line,Monotherapy,MSS,4,Negative (TPS<1%),SD,10.5,10.5,3.6,No,N/A,N/A
+376,PP-0374,Wild-type,Wild-type,Wild-type,69.6,Male,Colon,I-II,Moderate,6.2,Yes,Tislelizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,10.4,Positive (TPS≥1%),SD,17.5,31.6,32.3,No,N/A,N/A
+377,PP-0375,Wild-type,Wild-type,Wild-type,80.6,Female,Colon,I-II,Moderate,3.9,No,N/A,N/A,N/A,MSS,20.4,Negative (TPS<1%),N/A,,23.1,6.4,Yes,Grade 1-2,Hepatitis
+378,PP-0376,Wild-type,Wild-type,Wild-type,53.7,Male,Rectum,IV,Moderate,2.9,Yes,Sintilimab,First-line,Immunotherapy + Chemotherapy,MSS,9.9,Negative (TPS<1%),PD,94,23.4,135.3,No,N/A,N/A
+379,PP-0377,Wild-type,Wild-type,Wild-type,68.8,Female,Colon,IV,Poor,5.6,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSI-H,9.2,Negative (TPS<1%),SD,-23.4,3.9,42.1,No,N/A,N/A
+380,PP-0378,Wild-type,Wild-type,Wild-type,62.5,Female,Colon,I-II,Moderate,8.1,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,8,Negative (TPS<1%),SD,-22.9,9.8,6.6,No,N/A,N/A
+381,PP-0379,Wild-type,Wild-type,Wild-type,80.9,Female,Colon,III,Moderate,5.7,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,3.6,Negative (TPS<1%),SD,-5.8,13.8,44.2,No,N/A,N/A
+382,PP-0380,Wild-type,Wild-type,Wild-type,53.4,Male,Colon,IV,Moderate,9.5,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,15.8,Negative (TPS<1%),SD,-28.5,6.4,57.7,No,N/A,N/A
+383,PP-0381,Wild-type,Wild-type,Wild-type,53.1,Male,Rectum,IV,Poor,2.7,Yes,Tislelizumab,Second-line,Monotherapy,MSS,5.9,Negative (TPS<1%),PR,-55.4,3.1,6.9,No,N/A,N/A
+384,PP-0382,Wild-type,Wild-type,Wild-type,55.3,Male,Rectum,III,Poor,6,Yes,Tislelizumab,Second-line,Monotherapy,MSS,10.3,Negative (TPS<1%),PD,50.7,10.8,23.2,No,N/A,N/A
+385,PP-0383,Wild-type,Wild-type,Wild-type,41.3,Female,Colon,III,Poor,3.1,Yes,Nivolumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,3.7,Negative (TPS<1%),SD,5.3,5.9,43.4,Yes,Grade 3-4,Rash
+386,PP-0384,Wild-type,Wild-type,Wild-type,56,Male,Rectum,III,Well,6.8,Yes,Pembrolizumab,First-line,Monotherapy,MSS,4.4,Negative (TPS<1%),SD,-14.7,14.2,45.1,No,N/A,N/A
+387,PP-0385,Wild-type,Wild-type,Wild-type,53.8,Male,Rectum,I-II,Moderate,8,Yes,Nivolumab,Second-line,Monotherapy,MSS,16.4,Negative (TPS<1%),SD,-18.6,9,36.8,No,N/A,N/A
+388,PP-0386,Wild-type,Wild-type,Wild-type,62.2,Female,Rectum,III,Well,5,Yes,Sintilimab,Second-line,Immunotherapy + Chemotherapy,MSS,6.7,Negative (TPS<1%),PD,30.5,7.2,117.4,No,N/A,N/A
+389,PP-0387,Wild-type,Wild-type,Wild-type,63.9,Male,Colon,IV,Moderate,1,No,N/A,N/A,N/A,MSS,16.5,Negative (TPS<1%),N/A,,5.5,122.3,No,N/A,N/A
+390,PP-0388,Wild-type,Wild-type,Wild-type,78.1,Female,Colon,IV,Well,6.5,Yes,Tislelizumab,First-line,Immunotherapy + Chemotherapy,MSS,7.7,Positive (TPS≥1%),SD,-27.8,10,7.6,No,N/A,N/A
+391,PP-0389,Wild-type,Wild-type,Wild-type,69.5,Male,Colon,IV,Moderate,7,Yes,Nivolumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,3.2,Positive (TPS≥1%),PR,-41,25.5,25.1,No,N/A,N/A
+392,PP-0390,Wild-type,Wild-type,Wild-type,55.5,Male,Rectum,IV,Moderate,6.9,Yes,Pembrolizumab,Third-line or later,Monotherapy,MSS,12.5,Positive (TPS≥1%),PR,-76,17.8,60.4,Yes,Grade 1-2,Pneumonitis
+393,PP-0391,Wild-type,Wild-type,Wild-type,52.5,Female,Colon,I-II,Well,8.8,Yes,Tislelizumab,Third-line or later,Monotherapy,MSS,6,Negative (TPS<1%),SD,-28.5,12.4,14.1,No,N/A,N/A
+394,PP-0392,Wild-type,Wild-type,Wild-type,65.3,Male,Colon,III,Moderate,3.5,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSS,11.3,Positive (TPS≥1%),PR,-39.6,19.4,22.7,No,N/A,N/A
+395,PP-0393,Wild-type,Wild-type,Wild-type,48.7,Female,Colon,I-II,Moderate,7.6,No,N/A,N/A,N/A,MSS,8.1,Positive (TPS≥1%),N/A,,15.8,4.1,No,N/A,N/A
+396,PP-0394,Wild-type,Wild-type,Wild-type,77.6,Male,Rectum,I-II,Moderate,8.7,Yes,Nivolumab,Second-line,Immunotherapy + Anti-angiogenic,MSS,3.7,Negative (TPS<1%),PD,93.2,13.4,13.6,No,N/A,N/A
+397,PP-0395,Wild-type,Wild-type,Wild-type,71.7,Male,Colon,IV,Well,1.9,No,N/A,N/A,N/A,MSS,8.7,Negative (TPS<1%),N/A,,31.2,37.4,No,N/A,N/A
+398,PP-0396,Wild-type,Wild-type,Wild-type,56.5,Female,Rectum,IV,Moderate,6.7,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,24,Negative (TPS<1%),PD,74.7,11.6,33.5,No,N/A,N/A
+399,PP-0397,Wild-type,Wild-type,Wild-type,45,Female,Rectum,I-II,Moderate,4.8,Yes,Sintilimab,First-line,Immunotherapy + Anti-angiogenic,MSS,10.2,Positive (TPS≥1%),PR,-40.9,4.9,83.2,No,N/A,N/A
+400,PP-0398,Wild-type,Wild-type,Wild-type,73.3,Female,Colon,III,Well,5.8,Yes,Pembrolizumab,Third-line or later,Monotherapy,MSS,7.8,Negative (TPS<1%),PD,83.9,39.5,31.1,No,N/A,N/A
+401,PP-0399,Wild-type,Wild-type,Wild-type,59.7,Male,Rectum,IV,Well,6.8,No,N/A,N/A,N/A,MSS,13.7,Negative (TPS<1%),N/A,,29.8,14.4,No,N/A,N/A
+402,PP-0400,Wild-type,Wild-type,Wild-type,72.2,Female,Colon,I-II,Moderate,4.9,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSI-H,8.9,Negative (TPS<1%),SD,-17.8,5.6,23.5,No,N/A,N/A
+403,PP-0401,Wild-type,Wild-type,Wild-type,46.1,Male,Rectum,III,Poor,4.4,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,8.9,Negative (TPS<1%),PD,78.2,13.3,16.6,No,N/A,N/A
+404,PP-0402,Wild-type,Wild-type,Wild-type,55.3,Male,Colon,IV,Moderate,6.1,Yes,Tislelizumab,First-line,Monotherapy,MSS,4.6,Negative (TPS<1%),PD,32.5,14.3,29,No,N/A,N/A
+405,PP-0403,Wild-type,Wild-type,Wild-type,60.8,Female,Rectum,III,Moderate,3.5,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSI-H,9,Positive (TPS≥1%),PR,-69.4,4.9,34.4,No,N/A,N/A
+406,PP-0404,Wild-type,Wild-type,Wild-type,61.2,Male,Rectum,I-II,Moderate,3.5,Yes,Tislelizumab,Second-line,Monotherapy,MSS,13.4,Positive (TPS≥1%),PD,35,17.9,26,No,N/A,N/A
+407,PP-0405,Wild-type,Wild-type,Wild-type,56.7,Female,Rectum,I-II,Moderate,7.6,Yes,Tislelizumab,Second-line,Immunotherapy + Chemotherapy,MSS,5.3,Positive (TPS≥1%),PR,-30.1,22,8.6,No,N/A,N/A
+408,PP-0406,Wild-type,Wild-type,Wild-type,66.5,Male,Rectum,IV,Well,3.4,Yes,Nivolumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,16.3,Negative (TPS<1%),CR,-91.6,13.6,8.9,No,N/A,N/A
+409,PP-0407,Wild-type,Wild-type,Wild-type,51,Male,Colon,III,Moderate,7.5,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,7.6,Negative (TPS<1%),SD,11.4,4.5,13.7,No,N/A,N/A
+410,PP-0408,Wild-type,Wild-type,Wild-type,59.5,Female,Rectum,I-II,Poor,7.1,Yes,Nivolumab,First-line,Immunotherapy + Chemotherapy,MSI-H,5.1,Negative (TPS<1%),SD,14.3,5.1,14.6,No,N/A,N/A
+411,PP-0409,Wild-type,Wild-type,Wild-type,61.9,Female,Rectum,IV,Moderate,2,No,N/A,N/A,N/A,MSS,13.2,Positive (TPS≥1%),N/A,,8.4,44.3,Yes,Grade 1-2,Rash
+412,PP-0410,Wild-type,Wild-type,Wild-type,65.5,Female,Colon,I-II,Poor,4.4,No,N/A,N/A,N/A,MSS,6.9,Negative (TPS<1%),N/A,,7.8,6.4,No,N/A,N/A
+413,PP-0411,Wild-type,Wild-type,Wild-type,67.3,Female,Colon,IV,Moderate,8.7,No,N/A,N/A,N/A,MSS,11.7,Negative (TPS<1%),N/A,,21.8,11.6,No,N/A,N/A
+414,PP-0412,Wild-type,Wild-type,Wild-type,50.5,Female,Rectum,I-II,Well,3.7,Yes,Nivolumab,First-line,Monotherapy,MSS,6.9,Negative (TPS<1%),PD,20.7,9.4,32.4,Yes,Grade 1-2,Diarrhea/Colitis
+415,PP-0413,Wild-type,Wild-type,Wild-type,46.7,Female,Rectum,IV,Poor,4.9,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,7.8,Negative (TPS<1%),PR,-67.5,11.3,54.5,Yes,Grade 3-4,Thyroid Dysfunction
+416,PP-0414,Wild-type,Wild-type,Wild-type,72.6,Female,Rectum,III,Well,7.1,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,10.2,Positive (TPS≥1%),SD,13.6,13.7,11.4,No,N/A,N/A
+417,PP-0415,Wild-type,Wild-type,Wild-type,63.9,Male,Colon,I-II,Moderate,7.8,Yes,Nivolumab,First-line,Monotherapy,MSS,9.3,Negative (TPS<1%),SD,0.1,45,26.5,No,N/A,N/A
+418,PP-0416,Wild-type,Wild-type,Wild-type,53.9,Male,Rectum,I-II,Well,5.4,Yes,Pembrolizumab,First-line,Monotherapy,MSS,2.9,Negative (TPS<1%),PR,-39.8,8.8,49.1,No,N/A,N/A
+419,PP-0417,Wild-type,Wild-type,Wild-type,75.1,Male,Colon,I-II,Well,4.6,Yes,Pembrolizumab,Second-line,Immunotherapy + Chemotherapy,MSS,4.6,Positive (TPS≥1%),PD,41.5,11.7,31.2,No,N/A,N/A
+420,PP-0418,Wild-type,Wild-type,Wild-type,61.9,Female,Rectum,IV,Moderate,9.3,Yes,Pembrolizumab,Third-line or later,Monotherapy,MSS,12.7,Positive (TPS≥1%),SD,-24.9,56.1,18.2,No,N/A,N/A
+421,PP-0419,Wild-type,Wild-type,Wild-type,71.6,Female,Colon,IV,Moderate,10,Yes,Nivolumab,First-line,Monotherapy,MSS,7.5,Negative (TPS<1%),SD,-4.9,7.8,24.9,No,N/A,N/A
+422,PP-0420,Wild-type,Wild-type,Wild-type,61.4,Male,Rectum,III,Moderate,8.3,No,N/A,N/A,N/A,MSS,6.2,Negative (TPS<1%),N/A,,20.7,6.8,No,N/A,N/A
+423,PP-0421,Wild-type,Wild-type,Wild-type,79.8,Female,Rectum,III,Moderate,6.2,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,4.1,Negative (TPS<1%),PR,-57.9,2.5,14.2,No,N/A,N/A
+424,PP-0422,Wild-type,Wild-type,Wild-type,76.9,Female,Colon,IV,Well,4.1,Yes,Nivolumab,Third-line or later,Monotherapy,MSS,4.7,Positive (TPS≥1%),SD,-4,3.1,16.2,Yes,Grade 1-2,Rash
+425,PP-0423,Wild-type,Wild-type,Wild-type,58.5,Male,Rectum,IV,Well,4.1,Yes,Pembrolizumab,First-line,Monotherapy,MSS,2.9,Negative (TPS<1%),SD,-28.6,13.9,11.1,No,N/A,N/A
+426,PP-0424,Wild-type,Wild-type,Wild-type,69.7,Female,Colon,III,Moderate,7.2,Yes,Nivolumab,Second-line,Monotherapy,MSS,7.6,Negative (TPS<1%),PD,77,3.6,24,No,N/A,N/A
+427,PP-0425,Wild-type,Wild-type,Wild-type,66.7,Female,Rectum,III,Moderate,7,Yes,Sintilimab,Third-line or later,Monotherapy,MSS,5.9,Negative (TPS<1%),SD,-26.5,17.9,5.8,No,N/A,N/A
+428,PP-0426,Wild-type,Wild-type,Wild-type,73.4,Male,Rectum,III,Moderate,9.2,No,N/A,N/A,N/A,MSS,4.9,Negative (TPS<1%),N/A,,17.4,43.7,No,N/A,N/A
+429,PP-0427,Wild-type,Wild-type,Wild-type,51.9,Female,Colon,IV,Moderate,7.5,No,N/A,N/A,N/A,MSI-H,7.7,Positive (TPS≥1%),N/A,,19.1,60.2,Yes,Grade 3-4,Pneumonitis
+430,PP-0428,Wild-type,Wild-type,Wild-type,67.1,Male,Rectum,I-II,Poor,2.5,Yes,Pembrolizumab,First-line,Monotherapy,MSS,9.6,Negative (TPS<1%),PD,96.4,45.8,17.1,No,N/A,N/A
+431,PP-0429,Wild-type,Wild-type,Wild-type,70.5,Female,Rectum,III,Moderate,8.4,No,N/A,N/A,N/A,MSS,22.8,Negative (TPS<1%),N/A,,10.6,16.3,No,N/A,N/A
+432,PP-0430,Wild-type,Wild-type,Wild-type,44.6,Female,Colon,I-II,Moderate,3.7,No,N/A,N/A,N/A,MSS,3.8,Negative (TPS<1%),N/A,,9.8,77.4,No,N/A,N/A
+433,PP-0431,Wild-type,Wild-type,Wild-type,49.9,Female,Colon,IV,Moderate,5.1,No,N/A,N/A,N/A,MSS,14.3,Negative (TPS<1%),N/A,,3.8,11.4,No,N/A,N/A
+434,PP-0432,Wild-type,Wild-type,Wild-type,42,Male,Rectum,I-II,Moderate,6.6,No,N/A,N/A,N/A,MSS,13,Negative (TPS<1%),N/A,,25.7,51.3,Yes,Grade 1-2,Thyroid Dysfunction
+435,PP-0433,Wild-type,Wild-type,Wild-type,58.3,Female,Rectum,III,Moderate,10.6,Yes,Pembrolizumab,Second-line,Monotherapy,MSS,5.4,Negative (TPS<1%),PR,-63.8,7.6,45,No,N/A,N/A
+436,PP-0434,Wild-type,Wild-type,Wild-type,67.4,Female,Rectum,III,Poor,13.2,Yes,Pembrolizumab,Third-line or later,Immunotherapy + Chemotherapy,MSS,8.9,Negative (TPS<1%),PR,-51.2,12.4,75.4,No,N/A,N/A
+437,PP-0435,Wild-type,Wild-type,Wild-type,74.6,Male,Rectum,IV,Moderate,7.4,Yes,Sintilimab,First-line,Monotherapy,MSS,6.4,Negative (TPS<1%),PR,-62.2,10.3,51.6,No,N/A,N/A
+438,PP-0436,Wild-type,Wild-type,Wild-type,61.5,Female,Colon,I-II,Poor,5.6,Yes,Nivolumab,First-line,Monotherapy,MSS,8.8,Negative (TPS<1%),SD,-2.1,62.3,36.6,No,N/A,N/A
+439,PP-0437,Wild-type,Wild-type,Wild-type,75.8,Male,Rectum,III,Poor,7.2,No,N/A,N/A,N/A,MSS,17,Negative (TPS<1%),N/A,,10.1,40.5,No,N/A,N/A
+440,PP-0438,Wild-type,Wild-type,Wild-type,48.1,Female,Colon,III,Poor,8,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,10.8,Negative (TPS<1%),SD,-8.8,7.6,153.4,No,N/A,N/A
+441,PP-0439,Wild-type,Wild-type,Wild-type,45.1,Male,Colon,III,Poor,5.3,No,N/A,N/A,N/A,MSS,10.3,Negative (TPS<1%),N/A,,11.1,18.2,Yes,Grade 1-2,Pneumonitis
+442,PP-0440,Wild-type,Wild-type,Wild-type,60.3,Male,Colon,III,Moderate,10.1,No,N/A,N/A,N/A,MSS,6.5,Positive (TPS≥1%),N/A,,5.5,54.6,No,N/A,N/A
+443,PP-0441,Wild-type,Wild-type,Wild-type,64.3,Male,Colon,IV,Moderate,6.5,No,N/A,N/A,N/A,MSS,3.8,Negative (TPS<1%),N/A,,18,15.2,No,N/A,N/A
+444,PP-0442,Wild-type,Wild-type,Wild-type,60.5,Female,Colon,IV,Moderate,7.1,No,N/A,N/A,N/A,MSS,7.2,Positive (TPS≥1%),N/A,,14.7,6.8,No,N/A,N/A
+445,PP-0443,Wild-type,Wild-type,Wild-type,41.8,Male,Colon,I-II,Moderate,7.5,Yes,Nivolumab,First-line,Monotherapy,MSS,14.6,Negative (TPS<1%),SD,-28.7,11.2,32.6,No,N/A,N/A
+446,PP-0444,Wild-type,Wild-type,Wild-type,60,Female,Rectum,IV,Moderate,7,Yes,Pembrolizumab,First-line,Monotherapy,MSS,3.7,Negative (TPS<1%),PR,-35.9,32.4,12.3,No,N/A,N/A
+447,PP-0445,Wild-type,Wild-type,Wild-type,48.8,Male,Colon,III,Moderate,7.9,Yes,Sintilimab,Second-line,Immunotherapy + Chemotherapy,MSS,4.7,Negative (TPS<1%),PR,-44.7,4,11.1,No,N/A,N/A
+448,PP-0446,Wild-type,Wild-type,Wild-type,67,Male,Colon,I-II,Moderate,4.6,Yes,Pembrolizumab,First-line,Monotherapy,MSS,8.5,Negative (TPS<1%),PD,41.7,3.8,66.1,No,N/A,N/A
+449,PP-0447,Wild-type,Wild-type,Wild-type,64.2,Female,Colon,I-II,Moderate,4.7,Yes,Pembrolizumab,First-line,Immunotherapy + Chemotherapy,MSS,4.9,Negative (TPS<1%),SD,-1.7,29,29.3,No,N/A,N/A
+450,PP-0448,Wild-type,Wild-type,Wild-type,52.2,Female,Colon,I-II,Well,3.5,Yes,Nivolumab,Second-line,Immunotherapy + Chemotherapy,MSS,5.4,Negative (TPS<1%),PD,95.4,23,25.3,Yes,Grade 3-4,Rash
+451,PP-0449,Wild-type,Wild-type,Wild-type,56.1,Male,Colon,IV,Moderate,7,No,N/A,N/A,N/A,MSS,6.5,Positive (TPS≥1%),N/A,,9.2,17.4,No,N/A,N/A
+452,PP-0450,Wild-type,Wild-type,Wild-type,51.1,Female,Colon,IV,Well,7.8,Yes,Tislelizumab,First-line,Monotherapy,MSS,4,Negative (TPS<1%),PD,26.9,7.9,6.6,No,N/A,N/A

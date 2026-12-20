@@ -1,0 +1,27 @@
+Sheet row,De-identified Patient ID,Gene,ACMG Classification,"Variant Allele Frequency (VAF, %)",MSI Status,TMB (mut/Mb)
+3,PP-0001,POLE,Pathogenic (P),42.3,MSI-H,124.7
+4,PP-0002,POLE,Pathogenic (P),38.7,MSI-H,118.3
+5,PP-0003,POLE,Pathogenic (P),35.2,MSI-L,96.5
+6,PP-0004,POLE,Pathogenic (P),45.1,MSI-H,89.2
+7,PP-0005,POLE,Pathogenic (P),31.8,MSI-L,78.6
+8,PP-0006,POLE,Pathogenic (P),39.5,MSI-H,72.1
+9,PP-0007,POLE,Pathogenic (P),36.4,MSI-H,68.9
+10,PP-0008,POLE,Likely Pathogenic (LP),28.9,MSI-L,63.4
+11,PP-0009,POLE,Likely Pathogenic (LP),33.7,MSI-H,57.8
+12,PP-0010,POLE,Likely Pathogenic (LP),27.5,MSI-L,52.3
+13,PP-0017,POLE,Pathogenic (P),37.9,MSI-H,87.3
+14,PP-0018,POLD1,Pathogenic (P),34.5,MSI-H,62.8
+15,PP-0019,POLD1,Pathogenic (P),29.6,MSI-L,54.3
+16,PP-0020,POLD1,Pathogenic (P),32.4,MSI-H,48.9
+18,PP-0011,POLE,VUS,22.1,MSS,48.7
+19,PP-0012,POLE,VUS,19.8,MSS,45.2
+20,PP-0013,POLE,Pathogenic (P),48.6,MSI-H,159.2
+21,PP-0014,POLE,Pathogenic (P),41.2,MSI-H,102.6
+22,PP-0015,POLE,Likely Pathogenic (LP),25.3,MSI-L,39.5
+23,PP-0016,POLE,VUS,18.7,MSS,32.1
+24,PP-0021,POLD1,Likely Pathogenic (LP),21.7,MSI-L,32.7
+25,PP-0022,POLE,Likely Benign (LB),15.3,MSS,12.3
+26,PP-0023,POLE,VUS,12.8,MSS,9.7
+27,PP-0024,POLD1,Likely Benign (LB),14.6,MSS,7.8
+28,PP-0025,POLD1,VUS,13.2,MSS,10.2
+29,PP-0026,POLE,VUS,11.9,MSS,8.5
